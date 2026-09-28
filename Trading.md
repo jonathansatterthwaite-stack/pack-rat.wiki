@@ -1,0 +1,24 @@
+# Trading
+
+In a [[party|Party Play]], players can swap items and coins.
+
+## Offering a trade
+
+Press **Trade** on a player's card in the Party tab, or **Trade** in an item's details (that item is picked already).
+
+![Offering a trade](images/trade-builder.png)
+
+1. Pick who you're trading with.
+2. On the left, tick what you give; on the right, what you'd like back. Each side has a search box, and picked items stay listed while you search. For a stack, choose how many.
+3. Add coins to either side.
+4. Add a note if you like, and **Send offer**.
+
+Giving a container gives what's in it and strapped to it too (its contents are ticked with it). A deck of cards goes with its cards.
+
+## Answering an offer
+
+The other player sees the offer straight away, on the Party tab (the tab shows a count).
+
+![An offer arriving](images/trade-offer.png)
+
+**Accept** swaps everything at once, after checking both of you still have it all. **Decline** turns it down. Whoever made the offer can **Cancel** it until then, and both players see how it ended.

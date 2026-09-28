@@ -1,0 +1,69 @@
+# Your inventory
+
+The **Inventory** tab is your character: the character panel, the [[Combat]] panel, and everything carried.
+
+![The inventory](images/inventory-list.png)
+
+## Adding items
+
+- **From the catalog**: open the **Catalog** tab, tap an item, choose how many and where it goes (**Put in**), then **Add**, or **Buy** to pay for it from your purse. The **+** at the end of a row adds one straight away.
+- **From a shop** or **a trade** in a party: see [[Shops]] and [[Trading]].
+- **Your own items**: see [[Catalog and Custom Items]].
+
+## The character panel
+
+Armor Class (with how it's worked out), weight carried against your capacity, your coins, STR and DEX, and how many items you're attuned to.
+
+![The character panel](images/character-panel.png)
+
+Tap the arrow to collapse it. Closed, it still shows your coins (tap them to open the coin purse) and the weight you carry.
+
+![The character panel, collapsed](images/character-panel-closed.png)
+
+Capacity is STR × 15 lb (more for large creatures: see [[Settings and Backups]]). The bar changes colour as you get encumbered, and a warning shows under it.
+
+## List or tiles
+
+The two buttons beside the sort menu switch between a **list** and **tiles**.
+
+![Tile view](images/inventory-tiles.png)
+
+<img src="images/phone-tiles.png" alt="Tiles on a phone" width="320">
+
+On tiles, the small labels show an item's worth (top left) and weight (top right), and along the bottom how many are in a stack or how full a container is. Turn the worth and weight labels off with the coin and weight buttons next to the layout switch. The inventory and the catalog remember their own view.
+
+## Finding things
+
+![Search, sort and filters](images/filters.png)
+
+- **Search** by name, category, notes, or your own name for an item.
+- **Sort** by equipped first, name, type, heaviest, most valuable, quantity or recently added; the arrow reverses it.
+- **Filter** with the chips: *Equipped*, or a group like *Weapons* or *Gear & Tools*. Picking a group shows a second row to narrow it down (e.g. just Tools).
+
+While searching or filtering, everything matching is shown in one list, each tagged with where it is ("in Backpack").
+
+## An item's details
+
+Tap an item to open its details.
+
+![An item's details](images/item-details-blade.png)
+
+- **Display name**: your own name for this copy (e.g. *Dawnbringer* for a longsword). It's shown everywhere instead of the item's name, including to other players.
+- **Location**: move it into or out of a container (see [[Containers]]).
+- **Quantity**. Setting it to 0 removes the item.
+- **Equipped / worn** and **Attuned**, for items that can be. Attuning to more than 3 items warns you.
+- **Charges**, for items with them.
+- **Notes**: engravings, who gave it to you…
+- **Change icon**: pick a different icon or a drawing for this copy (see [[Drawn Icons]]).
+
+Along the bottom: **Remove**, **Sell** (at a price you choose), **Edit** (change this copy only), **Save as custom** (make it a reusable custom item) and, in a party, **Trade**.
+
+## Stacks
+
+Identical items stack: 5 rations are one row with a quantity of 5. Use **+** and **−** on the row, or type the number.
+
+**Split stack** (in the details) divides a stack in two. Choose how many go into the new stack with the slider, and where it goes.
+
+![Splitting a stack](images/split-stack.png)
+
+**Combine** joins identical stacks in the same place back together. Stacks with different display names stay separate.

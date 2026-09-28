@@ -1,0 +1,59 @@
+# Shops
+
+Shops are run by the host (usually the GM). In a party, players see the open shops on their own devices and buy with their character's coins. On your own, you can make shops for yourself too.
+
+![Shops](images/shops.png)
+
+## Buying
+
+Open a shop to see what it sells, with prices and how many are left.
+
+![Inside a shop](images/shop.png)
+
+**Buy** asks how many (bundles, for ammunition), shows the total and what you'll have left, and pays with change.
+
+![Buying arrows](images/shop-buy.png)
+
+In a party the host checks the stock and your coins and hands the item over in one step, so two players can't buy the same last potion.
+
+## Selling
+
+If a shop buys from players, it has a **Sell items to…** button. It lists what you carry with the shop's offer for each.
+
+![Selling to a shop](images/shop-sell.png)
+
+- An item the shop won't buy, or can't afford, says so.
+- Containers have to be emptied first. A deck of cards sells with its cards.
+- Some shopkeepers pay part in smaller coins (see *Small change* below).
+
+## Running a shop (the host)
+
+**New shop** (or **Edit** on a shop) opens the shop editor.
+
+![The shop editor](images/shop-editor.png)
+
+- **Name**, **shopkeeper**, **description** and a **sign** icon.
+- **Price adjustment**: a percentage on every price (+10% for a pricey shop, −20% for a sale).
+- **Open**: players only see open shops. **Close shop** hides it without losing anything.
+- **Add items** from the catalog, including your custom items. Leave **Price** empty for the list price, or set one; leave **Stock** empty for unlimited.
+
+### Money
+
+- **Unlimited funds**, or give the shop a till: sales to players fill it, and buying from players empties it. A shop won't buy what it can't pay for.
+- **Small change margin**: the share of each payout (money for items, and change) given in the next smaller coin, like a real shopkeeper. At 10%, selling for 9 gp pays 8 gp and 10 sp. Set 0% for the largest coins only.
+
+### Buying from players
+
+Tick **This shop buys items from players** and set:
+
+- a **default offer**, as a % of the list price (0% means it won't buy);
+- an offer for each **item type** (e.g. 100% for gems);
+- offers for **specific items**: their own %, or a fixed price (2 gp per wolf pelt, even though pelts have no list price).
+
+The most specific rule wins.
+
+### The stockroom
+
+What players sell goes to the shop's **stockroom**, which only the host sees. From there, **Put on shelf** (adding to that item's stock, or as a new item at a price you choose) or **throw it out**.
+
+Shops are kept with the host, so you can prepare them before a session.
