@@ -44,7 +44,7 @@ Examples:
 
 A variable can also be a formula of its own (press **ƒ** on its card), e.g. `angle = seconds * 6`.
 
-Live icons show the item's real values in your inventory; the catalog and the library show the drawing's own slider values.
+Live icons show the item's real values in your inventory, and keep updating in an item's open details (whose header switch shows the icon on its own). The catalog and the library show the drawing's own slider values.
 
 ## GM values
 

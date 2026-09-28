@@ -43,9 +43,13 @@ While searching or filtering, everything matching is shown in one list, each tag
 
 ## An item's details
 
-Tap an item to open its details.
+Tap an item to open its details. Its icon (or picture) shows large and faint behind them, like a watermark.
 
 ![An item's details](images/item-details-blade.png)
+
+The switch beside the close button hides the details and shows the icon at full strength. It's handy for [[live icons|Drawn Icons]], which keep updating while the details are open: a waterskin's level, a clock, a GM's curse.
+
+<img src="images/item-details-focus.png" alt="Just the icon: a waterskin three-quarters full" width="400">
 
 - **Display name**: your own name for this copy (e.g. *Dawnbringer* for a longsword). It's shown everywhere instead of the item's name, including to other players.
 - **Location**: move it into or out of a container (see [[Containers]]).

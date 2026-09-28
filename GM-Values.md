@@ -28,3 +28,25 @@ Each item uses the most specific value: its own, else its player's, else everyon
 Only the host can set GM values, and they're saved with the party.
 
 ![The cursed blade in a player's combat panel](images/gm-cursed-blade.png)
+
+## Controls: drag pins to set values
+
+Setting values with sliders is fine for a curse; for a ship's position on a map it's easier to drag it. **Controls**, at the top of the GM values tab, are boards with pins you drag. Each pin sets up to two GM values from where it is: one across the board and one down it.
+
+![Two controls: a sea chart with three pins, and a dial for one item's curse](images/gm-controls.png)
+
+- **New control**: give it a name and a background: any picture (a map, a dial, a diagram) or a blank square.
+- **Add pin**, as many as you like. For each pin choose:
+  - a **label** and a **colour**;
+  - the GM value it sets **across (x)** and **down (y)**. Leave one empty and the pin slides along one line;
+  - what the **edges** are worth: 0 to 100, say, so the middle is 50. A range can run backwards (10 down to 0);
+  - who it **sets the values for**: everyone, one player, or one of a player's items with a drawn icon.
+- **Drag a pin**, or select it and use the arrow keys (Shift for bigger steps). Players' icons follow as it moves, and the list under the board shows the values.
+
+![Editing a control](images/gm-control-editor.png)
+
+A pin shows where its values are, so setting a value in the list below moves the pin too. A pin whose values haven't been set yet sits in the middle, drawn as a hollow ring.
+
+Make as many controls as you like: a map for ships, a dial for a storm's strength, a square for a creature's mood. They're kept on the GM's device (and in its backups), so they're ready for the next session.
+
+**An example:** a player's compass icon has a needle, drawn pointing up, whose rotation is bound to `deg(atan2(gm_ship_x - 50, 50 - gm_ship_y))`. Drag the ship on the sea chart and every compass turns to point from the middle of the chart towards it.
