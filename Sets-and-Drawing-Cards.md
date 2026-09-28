@@ -1,4 +1,3 @@
-# Sets and drawing cards
 
 A **set** is an item made of pieces kept together: a deck of playing cards, a tarot deck, a chess set, a bag of tiles. The pieces don't clutter your inventory while they're in the set.
 

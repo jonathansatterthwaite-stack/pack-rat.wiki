@@ -1,4 +1,3 @@
-# Shops
 
 Shops are run by the host (usually the GM). In a party, players see the open shops on their own devices and buy with their character's coins. On your own, you can make shops for yourself too.
 

@@ -1,4 +1,3 @@
-# Catalog and custom items
 
 ## The catalog
 

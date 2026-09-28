@@ -1,4 +1,3 @@
-# Your inventory
 
 The **Inventory** tab is your character: the character panel, the [[Combat]] panel, and everything carried.
 

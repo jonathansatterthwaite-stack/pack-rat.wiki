@@ -1,4 +1,3 @@
-# Settings and backups
 
 ![Settings](images/settings.png)
 

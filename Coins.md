@@ -1,4 +1,3 @@
-# Coins
 
 Tap the coins in the character panel to open the **coin purse**.
 

@@ -1,4 +1,3 @@
-# Drawn icons
 
 Draw your own icons from shapes, and make them **live**: a waterskin that shows how much water is left, a clock that tells the time, a blade that glows as the GM raises its curse.
 

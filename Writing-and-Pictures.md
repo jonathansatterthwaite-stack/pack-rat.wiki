@@ -1,4 +1,3 @@
-# Writing and pictures
 
 Paper, parchment, books, journals and letters can be written in and read. Maps, portraits and handouts can be just a picture.
 

@@ -1,4 +1,3 @@
-# Party play
 
 In a party, everyone at the table uses Pack Rat on their own phone or laptop, with their own inventory. Players see each other, [[trade|Trading]] items and coins, and buy from the GM's [[Shops]]. It works over your home Wi-Fi: nothing goes over the internet.
 

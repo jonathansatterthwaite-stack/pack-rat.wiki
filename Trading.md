@@ -1,4 +1,3 @@
-# Trading
 
 In a [[party|Party Play]], players can swap items and coins.
 

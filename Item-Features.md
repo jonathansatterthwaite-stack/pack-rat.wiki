@@ -1,4 +1,3 @@
-# Item features
 
 Features are what an item can do, whatever its type. A custom pouch can be a container, a book can be written in, a ring can add to your Armor Class.
 

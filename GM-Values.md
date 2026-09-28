@@ -1,4 +1,3 @@
-# GM values
 
 GM values are numbers the GM sets during a [[party|Party Play]] that change players' [[drawn icons|Drawn Icons]]: how cursed a blade is, how much fuel is left in a lantern, how close a bomb is to going off. Players see the change straight away.
 

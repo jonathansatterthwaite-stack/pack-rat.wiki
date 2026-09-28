@@ -1,4 +1,3 @@
-# Containers
 
 Backpacks, chests, pouches, quivers, map cases, waterskins… Anything that holds other things.
 

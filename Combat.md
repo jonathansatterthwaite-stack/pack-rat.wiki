@@ -1,4 +1,3 @@
-# Combat
 
 The **Combat** panel, above your inventory, shows your equipped weapons ready to use.
 
