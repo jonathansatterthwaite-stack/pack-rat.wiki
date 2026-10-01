@@ -21,7 +21,8 @@
 - [[Running the Game]]
 - [[Trading]]
 - [[Shops]]
-- [[GM Values]]
+- [[GM Controls]]
+- [[Treasure]]
 
 **Everything else**
 - [[Settings and Backups]]

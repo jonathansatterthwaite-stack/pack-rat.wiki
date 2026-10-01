@@ -42,6 +42,6 @@ Players with characters already on their device choose which to play, can make a
 
 ## The GM
 
-The host is the GM until it makes another device a GM (**Make GM** on the Party tab's devices). The GM needn't play a character, and needn't be the host. GMs get the **GM** tab: every player at a glance, GM values and controls. They also choose the campaign the party plays. See [[Running the Game]].
+The host is the GM until it makes another device a GM (**Make GM** on the Party tab's devices). The GM needn't play a character, and needn't be the host. GMs get the **GM** tab: controls and values, every player at a glance, and treasure. They also choose the campaign the party plays. See [[Running the Game]].
 
 There are no passwords, so only host on a network you trust.

@@ -11,7 +11,7 @@
 | **Rule packages** | Custom items and templates, shared by the campaigns that use them. | Rename, export, copy, delete, and **New**. |
 | **Drawings** | Icons drawn in the icon editor, kept as SVG (see [[Drawn Icons]]). | Export, delete. |
 | **Shops** | Each campaign's shops. | Delete. |
-| **GM controls** | Each campaign's controls (see [[GM Values]]). | Delete. |
+| **GM panels** | Each campaign's control panels (see [[GM Controls]]). | Delete. |
 | **Pictures** | Pictures in documents, item images, set pieces and control backgrounds. | **Clear unused pictures**. |
 
 Characters playing in a party can't be moved to another campaign while they're in it.

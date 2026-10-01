@@ -29,7 +29,7 @@ Pack Rat starts with a campaign called *My campaign* and a blank character calle
 | **Inventory** | Your character: stats, attacks and everything carried. See [[Your Inventory]]. |
 | **Catalog** | Every item you can add, from the SRD 5.1, plus your own: **Items**, **My items**, **Drawings** and **Templates**. See [[Catalog and Custom Items]]. |
 | **Shops** | Shops to buy from and sell to. See [[Shops]]. |
-| **GM** | Only for GMs: the players at a glance, GM values and controls. See [[Running the Game]]. |
+| **GM** | Only for GMs: controls and values, the players at a glance, treasure. See [[Running the Game]]. |
 | **Party** | Only in a party: the other players, trades, and for the host the devices. See [[Party Play]]. |
 | **Settings** | **Settings** (role, characters, rules, backups, this guide), **Campaigns** and **Files**. See [[Settings and Backups]], [[Campaigns]] and [[Files]]. |
 

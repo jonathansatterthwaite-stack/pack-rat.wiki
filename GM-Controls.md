@@ -1,0 +1,114 @@
+The GM tab's **Controls** is where a GM runs the game's moving parts. It has three tabs of its own:
+
+- **Panels**: your own grids of sliders, switches, buttons, dropdowns and maps for setting values in play.
+- **Values**: every value, and what it's set to.
+- **Connections**: what reacts to what: items' triggers and layers, the values they read, and what changes them.
+
+## Values: Global and Local
+
+A **value** is a number the GM sets, which other things follow: players' [[drawn icons|Drawn Icons]], [[shops|Shops]] (when they open, their prices), and the panels' readouts.
+
+- **Global values** are one number for the whole campaign, the same for everyone: the weather, a doom clock, the market being open.
+- **Local values** belong to one character, or one item. An item uses its own if it has one, else its character's. Use them for a blade's curse, a lantern's fuel, or one player's luck.
+
+A value's name is a word: letters, digits and `_`, starting with a letter (`storm`, `ship_x`, `doom`).
+
+![The Values tab](images/gm-values.png)
+
+The **Values** tab lists every value Pack Rat knows of, from panels, drawings and shops:
+
+- **Global values**, each with a slider and a number;
+- **Local values**: for each, every character (their own value), then the items that use it (each item's own).
+
+A level without its own value says *inherited*. The **×** clears a value, so the level above applies again. Values change for everyone straight away.
+
+## Panels
+
+A **panel** is a grid you fill with controls, arranged as suits you. Each control sets a value.
+
+![A panel: page tabs, sliders, switches, buttons, a dropdown, a polygon and a range slider](images/gm-panel.png)
+
+**New panel** makes one: give it a name and a grid size (6 columns by 4 rows to start; the cells are always square). It opens in **Arrange** mode.
+
+### Arranging
+
+![Arranging a panel](images/gm-panel-arrange.png)
+
+- **+** on an empty cell adds a control there.
+- Drag a control to move it, or drag its corner to resize it. With a control selected, the arrow keys move it and **Shift**+arrows resize it.
+- The **pencil** edits a control, or removes it.
+- A control dropped onto another turns red and goes back.
+- **Done** finishes arranging.
+
+### Kinds of control
+
+Every control has a label and a colour. Each one that sets a value says which value, and **for** whom: **Everyone** (a Global value), a character (their Local value) or one item.
+
+| Control | What it does |
+|---|---|
+| **Slider** | Slide between two numbers, with a step. Taller than it's wide, it stands upright. |
+| **Range slider** | Two handles on one track, setting two values: a lower and an upper (a temperature range). |
+| **Switch** | On or off: two numbers (1 and 0 unless you change them). |
+| **Button** | Sets a value to an amount, or adds one (a negative takes away): "Doom +1". |
+| **Dropdown** | A list of choices, each with a label and a number. |
+| **Polygon** | A shape with 3 to 8 corners, each setting its own value. Drag the handle anywhere inside: the nearer a corner, the more its value. At a corner it has it all, along an edge the two ends share it, and in the middle all share it evenly. |
+| **Board** | A picture (a map, a dial) or a blank square with **pins** to drag. Each pin sets two values, from where it is across and down. |
+| **Icon** | Any item icon, as a picture. |
+| **Text** | Words, and the value it shows (a doom clock's count). |
+
+**Sliders and switches** have **More is towards** (or **On is towards**): right or top, or left or bottom. **Dropdown choices** have a label and a value each; leave the value empty to use the label (if it's a number) or the choice's place.
+
+![Editing a polygon control](images/gm-control-editor.png)
+
+### Boards
+
+A board fills the space you give it. The corner **expand** button opens it full screen, to zoom (− and +, **Fit**, Ctrl+wheel, or pinch) and scroll. Pins still drag while zoomed, and the list below shows their values.
+
+![A board on its own page: a sea chart with two ships](images/gm-panel-sea.png)
+
+In a board's **Edit board…**: a picture or a blank square, then **Add pin** for each. For each pin choose a label and colour, the value it sets **across** and **down** (leave one empty to slide along a line), what the edges are worth (0 to 100, say; a range can run backwards), and who it sets the values for.
+
+**An example:** a player's compass icon has a needle whose rotation is bound to `deg(atan2(global_ship_x - 50, 50 - global_ship_y))`. Drag the ship on the sea chart and every compass turns towards it.
+
+### Pages and sections
+
+A big panel can have **tabs**. In Arrange:
+
+- **+ Page tabs** adds tabs that choose the page (text, like *Weather* and *Sea*). They sit along the top, or the bottom.
+- **+ Section tabs** adds tabs that choose a section of the page (icons, with the section's name when you point at them). They sit down a side.
+
+Tab bars sit on the grid like controls: move them with the handle in their corner, and resize them. A bar wider than it's tall lays its tabs across, else down; cells it doesn't use are free for controls.
+
+Each control shows on a **page** and a **section** (in its editor), or on every page or every section: a doom clock that's always there. Controls on different pages can use the same cells. Arranging works on the page and section showing; the tabs still work while arranging.
+
+A tab bar's pencil renames its tabs, sets a section's icon, reorders, adds and removes them. Removing a tab asks what happens to its controls: remove them, show them on every page (or section), or move them to another tab.
+
+Panels belong to the campaign, on the GM's device (and in its backups), ready for the next session.
+
+## Connections
+
+![The Connections tab](images/gm-connections.png)
+
+**Connections** lists every item that reacts to something, by character, and what joins it up:
+
+- its **triggers** in words ("When Attuned turns on: turn Cursed on");
+- its **layers** (see [[Item States and Triggers]]): on or off, and what each changes or locks;
+- what it **reads**, with the values now;
+- what's **set** on it, and what **changes** it: the player, your state menu, its triggers, a panel's controls;
+- what it **shows**: its live icon, what it is now.
+
+Below that, **What each Global value reaches**: for each, the items that read it, the shops that follow it, and the controls that set it. Look here before moving a dial.
+
+**The cog:** on a GM's device, connected items have a small cog beside their name (in inventories, item details and the Players tab). It opens Connections at that item. Players never see it.
+
+## In drawings
+
+In the icon editor's **Variables** tab, **+ Global value** and **+ Local value** add a variable named `global_…` or `local_…` (rename it, keeping the start). Its slider sets the default and the range. Bind layers to it like any other variable: the cursed blade below has a ring whose opacity follows its curse. See [[Drawn Icons]].
+
+![The cursed blade in a player's combat panel](images/gm-cursed-blade.png)
+
+Drawings made before Global and Local values used `gm_` names (`gm_curse`). They still work: the item's own value, else its character's, else the Global. They're tagged `gm_` in the Values tab.
+
+## Preparing, and in a party
+
+Outside a party, with the GM role (see [[Running the Game]]), values are the campaign's **starting values**: they go to the party when you load the campaign into it, and your own icons show them meanwhile. In a party, the host keeps them, and every device sees changes as they happen. Only GMs see the Controls tab.

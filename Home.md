@@ -37,7 +37,8 @@ See [[Getting Started]] for installing and your first character.
 - [[Running the Game]]: the GM: preparing campaigns, the players at a glance, host and GM roles.
 - [[Trading]]: swapping items and coins with other players.
 - [[Shops]]: the GM's shops: buying, selling, stock and money.
-- [[GM Values]]: numbers the GM sets that change players' drawn icons (a blade's curse, a lantern's fuel).
+- [[GM Controls]]: the GM's panels of sliders, switches and maps, the values they set, and what reacts to them.
+- [[Treasure]]: hoards and treasure tables; giving loot, or sharing it out among the players.
 
 **Everything else**
 - [[Settings and Backups]]: your role, player mode, rules options, backups.

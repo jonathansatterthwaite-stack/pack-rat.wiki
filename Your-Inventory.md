@@ -25,13 +25,13 @@ Capacity is STR × 15 lb (more for large creatures: see [[Settings and Backups]]
 
 ## List or tiles
 
-The two buttons beside the sort menu switch between a **list** and **tiles**.
+The two buttons at the end of the toolbar switch between a **list** and **tiles**.
 
 ![Tile view](images/inventory-tiles.png)
 
 <img src="images/phone-tiles.png" alt="Tiles on a phone" width="320">
 
-On tiles, the small labels show an item's worth (top left) and weight (top right), and along the bottom how many are in a stack or how full a container is. Turn the worth and weight labels off with the coin and weight buttons next to the layout switch. The inventory and the catalog remember their own view.
+On tiles, the small labels show an item's worth (top left) and weight (top right), and along the bottom how many are in a stack or how full a container is. Turn the worth and weight labels off with the coin and weight buttons next to the layout switch. Each list remembers its own view.
 
 ## Finding things
 
@@ -42,6 +42,8 @@ On tiles, the small labels show an item's worth (top left) and weight (top right
 - **Filter** with the chips: *Equipped*, or a group like *Weapons* or *Gear & Tools*. Picking a group shows a second row to narrow it down (e.g. just Tools).
 
 While searching or filtering, everything matching is shown in one list, each tagged with where it is ("in Backpack").
+
+**Every list of items works this way**, with the same search, sort, list or tiles and filters: the inventory, the [[catalog|Catalog and Custom Items]], My items, a shop's **Add items**, [[trades|Trading]], the GM's [[hoards|Treasure]] and their view of each player. Each list remembers its own search, filters and sort.
 
 ## An item's details
 

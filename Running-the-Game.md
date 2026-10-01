@@ -1,15 +1,15 @@
 
-The **GM** runs the game: shops, [[GM values|GM Values]] and controls, the campaign, and a view of every player's character. The GM doesn't need a character of their own, and needn't be the device hosting the party.
+The **GM** runs the game: shops, [[controls and values|GM Controls]], [[treasure|Treasure]], the campaign, and a view of every player's character. The GM doesn't need a character of their own, and needn't be the device hosting the party.
 
 ## Preparing, without a party
 
 Set **Settings → Role on this device** to **GM**. The **GM** tab appears, and you can prepare each campaign before the session:
 
 - **Shops**: stock them in the Shops tab ([[Shops]]).
-- **GM values**: starting values for your drawn icons' `gm_` values.
-- **Controls**: boards with pins for setting GM values (see [[GM Values]]).
+- **Controls**: panels of sliders, switches and maps, and the values they set, ready for the session (see [[GM Controls]]).
+- **Treasure**: hoards and treasure tables (see [[Treasure]]).
 
-![Preparing as GM: a weather control and starting values](images/gm-prep.png)
+![Preparing as GM: the Controls tab with a panel](images/gm-prep.png)
 
 All of it belongs to the campaign you're in. When you load the campaign into a party, it comes along. The Inventory tab only shows while the GM plays a character in the campaign.
 
@@ -30,9 +30,15 @@ Each device's name is set in **Settings** (**Rename**, under the role). A GM's l
 
 ## The GM tab
 
+Its tabs: **Controls**, **Players** (in a party) and **Treasure**.
+
+### Controls
+
+Panels for setting values in play, the **Values** themselves, and **Connections** (what reacts to what). See [[GM Controls]].
+
 ### Players
 
-Every character in the party at a glance, as the game system sums them up (D&D 5e: Armor Class, weight carried against capacity, attunement, STR and DEX, and equipped weapons with their to-hit and damage), and their coins. Each card has the character's **limits** the GM sets: D&D 5e's **Attunement slots** (3 unless you change it). The wand button on an item sets its **states**: On, Off, or the player's choice (identify it, curse it, lift a curse). See [[Item States and Triggers]]. **Inventory** opens their whole inventory, grouped by container. The search box finds an item on anyone.
+Every character in the party at a glance, as the game system sums them up (D&D 5e: Armor Class, weight carried against capacity, attunement, STR and DEX, and equipped weapons with their to-hit and damage), and their coins. Each card's inventory has the usual sort, list or tiles, and filters. Each card has the character's **limits** the GM sets: D&D 5e's **Attunement slots** (3 unless you change it). The wand button on an item sets its **states**: On, Off, or the player's choice (identify it, curse it, lift a curse). See [[Item States and Triggers]]. **Inventory** opens their whole inventory, grouped by container. The search box finds an item on anyone.
 
 ![The GM's players view](images/gm-players.png)
 
@@ -40,9 +46,9 @@ On a device set to the GM role, an item's details also have the **States (GM)** 
 
 ![The GM's state switches in an item's details](images/gm-states.png)
 
-### GM values
+### Treasure
 
-The `gm_` values players' drawn icons use, with **Controls** above them. See [[GM Values]].
+Hoards to give out or share among the players, and treasure tables to roll them up. See [[Treasure]].
 
 ## Campaigns in a party
 
@@ -51,7 +57,7 @@ The party plays one campaign at a time, chosen by a GM: the **campaign card** on
 ![Loading a campaign into the party](images/load-campaign.png)
 
 - The host keeps a separate save for each campaign the party plays, so switching back finds everything where you left it.
-- A campaign the party hasn't played yet starts with the GM's shops and starting GM values.
+- A campaign the party hasn't played yet starts with the GM's shops and starting values.
 - Every device follows: it switches to its own copy of the campaign (making one if needed) and plays its characters from it. A player with no character in that campaign makes or brings one.
 - The campaign's **game system**, money and states go with it: every device plays the same system, and the host works out shop payments in its money. A device without that system sees a notice on its Inventory tab: **Add it** (for one that comes with Pack Rat), or import its file in [[Files]].
 - The first campaign loaded takes over the party from before campaigns, with all its characters, shops and values.

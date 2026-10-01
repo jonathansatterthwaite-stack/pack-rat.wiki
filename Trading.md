@@ -8,7 +8,7 @@ Press **Trade** on a player's card in the Party tab, or **Trade** in an item's d
 ![Offering a trade](images/trade-builder.png)
 
 1. Pick who you're trading with.
-2. On the left, tick what you give; on the right, what you'd like back. Each side has a search box, and picked items stay listed while you search. For a stack, choose how many.
+2. On the left, tick what you give; on the right, what you'd like back. Each side lists items like an inventory, with its own search, sort and filters; picked items stay listed while you search. For a stack, choose how many.
 3. Add coins to either side.
 4. Add a note if you like, and **Send offer**.
 

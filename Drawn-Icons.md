@@ -46,11 +46,13 @@ A variable can also be a formula of its own (press **ƒ** on its card), e.g. `an
 
 Live icons show the item's real values in your inventory, and keep updating in an item's open details (whose header switch shows the icon on its own). The catalog and the library show the drawing's own slider values.
 
-## GM values
+## Global and Local values
 
-Variables whose names start with `gm_` are set by the GM during a party: **+ GM value** in the Variables tab adds one. See [[GM Values]].
+Variables named `global_…` and `local_…` follow values the GM sets: **+ Global value** and **+ Local value** in the Variables tab add one (rename it, keeping the start; its slider is the default and range). A Global is the same for everyone (`global_storm`); a Local is the item's own, else its character's (`local_curse`). See [[GM Controls]].
 
-![A GM value in the Variables tab](images/icon-editor-variables.png)
+![The Variables tab: Pack Rat's item values and the Global and Local values](images/icon-editor-variables.png)
+
+Older drawings' `gm_` names still work.
 
 ## The drawings library
 

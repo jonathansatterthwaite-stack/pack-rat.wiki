@@ -5,7 +5,7 @@ The Settings tab has three sub-tabs: **Settings**, **[[Campaigns]]** and **[[Fil
 
 ## Role on this device
 
-**Player** or **GM**. As GM you can prepare each campaign's shops, GM values and controls without hosting a party; see [[Running the Game]]. In a party, the host decides who's a GM.
+**Player** or **GM**. As GM you can prepare each campaign's shops, controls and values, and treasure without hosting a party; see [[Running the Game]]. In a party, the host decides who's a GM.
 
 Under it, **Rename** sets what this device is called in parties (the host sees devices by name).
 
@@ -48,4 +48,4 @@ Use Export and Import to move characters between devices.
 | Browser | That browser only. Clearing its site data deletes it, so export backups. |
 | In a party | Your device, with a live copy on the host. |
 
-The party itself (its characters' copies, trades, shops and GM values) is saved on the host.
+The party itself (its characters' copies, trades, shops, values and treasure being shared) is saved on the host.

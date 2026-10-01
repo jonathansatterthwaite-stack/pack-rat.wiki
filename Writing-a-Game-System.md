@@ -18,6 +18,7 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
   "features": [],
   "commonFields": [],
   "states": [],
+  "values": [],
   "stats": {},
   "campaignSettings": [],
   "terminology": {},
@@ -104,7 +105,7 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
 ```json
 "states": [
   { "key": "attuned", "label": "Attuned", "who": "player", "requires": "attunement",
-    "limit": { "gmValue": "gm_attuneSlots", "default": 3, "mode": "warn",
+    "limit": { "value": "attuneSlots", "default": 3, "mode": "warn",
                "text": "You can attune to at most {limit} items", "label": "Attunement slots" } },
   { "key": "identified", "label": "Identified", "who": "gm" }
 ]
@@ -113,7 +114,7 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
 - **`who`:** the player switches `"player"` states with a checkbox on the item; only the GM switches `"gm"` ones. The GM can always override any state (On / Off / the player's choice).
 - **`requires`:** only items with that feature (or a layer for the state) can have it.
 - **`limit`:** how many of a character's items can have the state on.
-  - The number is the GM value `gmValue` (for that character, or the whole party), else `default`.
+  - The number is the character's Local value named `value` (the GM sets it on the character's card, or in Controls → Values), else `default`. Older files' `"gmValue": "gm_attuneSlots"` still work.
   - `mode` is `"warn"` (allowed, with a warning) or `"block"`.
   - The GM sets each character's limit on their card in the GM tab.
 
@@ -148,6 +149,21 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
 - **`message`:** shown to the player.
 
 Triggers run on the device that owns the character, after every change. A chain stops after 10 steps.
+
+## Values
+
+Global and Local values are numbers the GM sets (see the guide's GM Controls page). A system can declare the ones it uses, to give them a label and a shape in the GM's Values tab:
+
+```json
+"values": [
+  { "name": "storm", "scope": "global", "label": "Storm", "default": 0, "min": 0, "max": 1, "step": 0.1 },
+  { "name": "curse", "scope": "local", "label": "Curse", "choices": ["None", "Uneasy", "Gripped", "Bound"] }
+]
+```
+
+- `scope` is `"global"` (one for the whole campaign) or `"local"` (a character's, or an item's).
+- `choices` names each step (0, 1, 2…): the GM picks from a list.
+- A state's `limit.value` is a Local value too (see above).
 
 ## Characters: `stats`, `campaignSettings` and `terminology`
 
@@ -242,9 +258,10 @@ Panels are your system's own screens:
 
 - **`PackRat.on("state", state => …)`:** called with the character whenever anything changes.
   - `state.character`: `{ id, name, stats, coins }`.
-  - `state.items`: one per inventory entry, as it is now: `{ uid, name, qty, equipped, states, features, main, template, root, location, inHolder, item, icon }`.
+  - `state.items`: one per inventory entry, as it is now: `{ uid, name, qty, equipped, states, values, features, main, template, root, location, inHolder, item, icon }`.
   - `state.totals`: `{ carried, coinsWorth, gearWorth, coins: [{ key, count }] }`.
   - `state.limits`: per limited state, `{ count, limit }`.
+  - `state.values`: `{ global: { name: n }, local: { name: n } }`: the Global values and the character's Locals (each item's own Locals are its `values`).
   - `state.settings`: the campaign's rules settings.
 - **`PackRat.request(action, args)`** asks for a change. The app checks each request first:
   - `setStat` (`{ key, value }`);

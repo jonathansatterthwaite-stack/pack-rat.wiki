@@ -1,5 +1,5 @@
 
-A **campaign** is one game: its game system, its characters, its shops, the GM's controls and starting GM values, and its rules settings. Play several campaigns on one device and switch between them; each keeps its own.
+A **campaign** is one game: its game system, its characters, its shops, the GM's controls and starting values, treasure, and its rules settings. Play several campaigns on one device and switch between them; each keeps its own.
 
 The campaign you're playing shows above your character's name at the top of the screen.
 
@@ -15,7 +15,9 @@ In a party the GM chooses the campaign, so it can't be switched there (see [Camp
 
 ![Campaigns](images/campaigns.png)
 
-Each campaign shows its game system, its characters, the rule packages it uses, its shops and controls, and when it was last played. A campaign whose system you haven't got (one imported from someone else) says so.
+Each campaign shows its game system, its characters, the rule packages it uses, its shops and GM panels, and when it was last played. A campaign whose system you haven't got (one imported from someone else) says so.
+
+**Playing as**, inset in each card, is the character that campaign plays. On the campaign you're playing it switches character (in a party, among your characters there); on another, it sets who that campaign opens with.
 
 - **Play this campaign** switches to it.
 - **Edit** changes its name, notes, rules and rule packages.

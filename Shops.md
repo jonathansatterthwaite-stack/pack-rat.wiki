@@ -33,8 +33,18 @@ If a shop buys from players, it has a **Sell items to…** button. It lists what
 
 - **Name**, **shopkeeper**, **description** and a **sign** icon.
 - **Price adjustment**: a percentage on every price (+10% for a pricey shop, −20% for a sale).
-- **Open**: players only see open shops. **Close shop** hides it without losing anything.
-- **Add items** from the catalog, including your custom items. Leave **Price** empty for the list price, or set one; leave **Stock** empty for unlimited.
+- **Open**: players only see open shops. **Close shop** hides it without losing anything. Or let a value decide (see *Shops that follow values* below).
+- **Add items** from the catalog (the same list as the Catalog tab, with its search and filters), including your custom items. Leave **Price** empty for the list price, or set one; leave **Stock** empty for unlimited.
+
+### Shops that follow values
+
+A shop can follow [[Global values|GM Controls]], so a panel's switch or slider runs it:
+
+- **Open: Open while a Global value says so**, with a value, a comparison (is, isn't, is under, is at most, is over, is at least) and a number: open while `market` is 1, say, with a **Market day** switch on a panel. A value that hasn't been set counts as 0.
+- **Prices follow a Global value**: every price is multiplied by it. 1.5 is half as much again, 0.5 is half price; while it isn't set, prices are as they are. The shop shows "Prices × 1.5".
+- **For sale only while…** (the eye button on an item): the item is for sale only while its condition holds. Players don't see it otherwise; you see it marked *Hidden*.
+
+Prices and opening change for everyone as soon as the value does, and in a party the host charges what's shown. What the shop pays when it buys from players isn't affected.
 
 ### Money
 
