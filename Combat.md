@@ -1,5 +1,5 @@
 
-The **Combat** panel, above your inventory, shows your equipped weapons ready to use.
+The **Combat** panel, above your inventory, shows your equipped weapons ready to use. It's D&D 5e's: it comes with that game system, like the character panel (other systems bring panels of their own).
 
 ![The combat panel](images/combat-panel.png)
 
@@ -20,8 +20,8 @@ An **unarmed strike** is always listed.
 - Set your **proficiency bonus**, and whether you're proficient with **Simple** and **Martial** weapons, at the top of the panel.
 - Weapons carried but not equipped are listed under the attacks: tap one to equip it.
 
-Tap the arrow on the panel to collapse it; it still lists your equipped weapons.
+Tap the arrow on the panel to collapse it; its header still lists your equipped weapons.
 
 ## Armor Class
 
-The character panel works out your AC from the armor and shield you wear, your DEX (limited by medium and heavy armor), magic bonuses, and items with an **Armor bonus** (a *Ring of Protection*, say: see [[Item Features]]). Items that need attunement only count while you're attuned. It warns you when your STR is too low for your armor, or when it gives disadvantage on Stealth.
+The character panel works out your AC from the armor and shield you wear, your DEX (limited by medium and heavy armor), magic bonuses, and items with an **Armor bonus** (a *Ring of Protection*, say: see [[Item Features]]). Items that need attunement only count while you're attuned. It uses each item as it is now: an AC bonus that comes with being identified only counts once it is (see [[Item States and Triggers]]). It warns you when your STR is too low for your armor, or when it gives disadvantage on Stealth.

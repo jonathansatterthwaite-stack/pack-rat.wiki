@@ -39,7 +39,7 @@ If a shop buys from players, it has a **Sell items to…** button. It lists what
 ### Money
 
 - **Unlimited funds**, or give the shop a till: sales to players fill it, and buying from players empties it. A shop won't buy what it can't pay for.
-- **Small change margin**: the share of each payout (money for items, and change) given in the next smaller coin, like a real shopkeeper. At 10%, selling for 9 gp pays 8 gp and 10 sp. Set 0% for the largest coins only.
+- **Small change margin**: the share of each payout (money for items, and change) given in the next smaller coin, like a real shopkeeper. At 10%, selling for 9 gp pays 8 gp and 10 sp. Set 0% for the largest coins only. Prices, funds and payouts are in the campaign's money (see [[Coins]]): the host is told the game system's coins when the GM loads the campaign.
 
 ### Buying from players
 
@@ -48,6 +48,8 @@ Tick **This shop buys items from players** and set:
 - a **default offer**, as a % of the list price (0% means it won't buy);
 - an offer for each **item type** (e.g. 100% for gems);
 - offers for **specific items**: their own %, or a fixed price (2 gp per wolf pelt, even though pelts have no list price).
+
+An item sells for what it's worth **as it is now**: an identified gem for its real value, a cursed item for whatever its curse says (see [[Item States and Triggers]]).
 
 The most specific rule wins.
 

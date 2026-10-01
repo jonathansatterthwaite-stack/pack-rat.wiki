@@ -32,9 +32,13 @@ Each device's name is set in **Settings** (**Rename**, under the role). A GM's l
 
 ### Players
 
-Every character in the party at a glance: armor class, weight carried against capacity, coins, attunement, STR and DEX, and equipped weapons with their to-hit and damage. **Inventory** opens their whole inventory, grouped by container. The search box finds an item on anyone.
+Every character in the party at a glance, as the game system sums them up (D&D 5e: Armor Class, weight carried against capacity, attunement, STR and DEX, and equipped weapons with their to-hit and damage), and their coins. Each card has the character's **limits** the GM sets: D&D 5e's **Attunement slots** (3 unless you change it). The wand button on an item sets its **states**: On, Off, or the player's choice (identify it, curse it, lift a curse). See [[Item States and Triggers]]. **Inventory** opens their whole inventory, grouped by container. The search box finds an item on anyone.
 
 ![The GM's players view](images/gm-players.png)
+
+On a device set to the GM role, an item's details also have the **States (GM)** switches.
+
+![The GM's state switches in an item's details](images/gm-states.png)
 
 ### GM values
 
@@ -49,4 +53,5 @@ The party plays one campaign at a time, chosen by a GM: the **campaign card** on
 - The host keeps a separate save for each campaign the party plays, so switching back finds everything where you left it.
 - A campaign the party hasn't played yet starts with the GM's shops and starting GM values.
 - Every device follows: it switches to its own copy of the campaign (making one if needed) and plays its characters from it. A player with no character in that campaign makes or brings one.
+- The campaign's **game system**, money and states go with it: every device plays the same system, and the host works out shop payments in its money. A device without that system sees a notice on its Inventory tab: **Add it** (for one that comes with Pack Rat), or import its file in [[Files]].
 - The first campaign loaded takes over the party from before campaigns, with all its characters, shops and values.

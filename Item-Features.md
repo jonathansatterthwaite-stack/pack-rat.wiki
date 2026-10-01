@@ -18,11 +18,15 @@ Items start with the features their template gives them (see [[Catalog and Custo
 | **Charges** | Has charges that get used up and recharge. | Maximum charges, and how it recharges (e.g. *1d6+1 at dawn*). |
 | **Equippable** | Can be equipped (or worn): the sword or shield button on its row. | None. |
 | **Stacks** | Identical copies share one row with a count (5 rations), rather than a row each. | None. |
-| **Attunement** | Needs attunement to use. | None: attune to it in its details. |
-| **Armor bonus** | Adds to your Armor Class while worn. | The bonus. |
 | **Bundle** | Sold in bundles, like 20 arrows: cost and weight are per bundle. | Bundle size. |
+| **Attunement** (D&D 5e) | Needs attunement to use: it can be **Attuned** (see [[Item States and Triggers]]). | None. |
+| **Armor bonus** (D&D 5e) | Adds to your Armor Class while worn. | The bonus. |
 | **Weapon** (D&D 5e) | Used to attack: shows in the [[Combat]] panel. | Melee or ranged, damage, damage type, properties, magic bonus. |
 | **Armor** (D&D 5e) | Worn for Armor Class: a suit of armor, or a shield. | Base AC, Dex modifier, Strength needed, stealth disadvantage, magic bonus. |
 | **Ammunition** (D&D 5e) | Fired by a weapon: listed with it in the Combat panel, and goes in quivers and cases. | Magic bonus. |
 
 Unticking a feature removes its settings from the item when you save.
+
+The features marked D&D 5e come with that game system; other systems bring their own (see [[Writing a Game System]]).
+
+What an item becomes when it's identified, attuned or cursed, and what happens by itself, is in [[Item States and Triggers]].

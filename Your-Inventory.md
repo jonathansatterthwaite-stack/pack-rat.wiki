@@ -1,5 +1,5 @@
 
-The **Inventory** tab is your character: the character panel, the [[Combat]] panel, and everything carried.
+The **Inventory** tab is your character: the panels of the campaign's game system (D&D 5e: the character panel and the [[Combat]] panel), and everything carried.
 
 ![The inventory](images/inventory-list.png)
 
@@ -11,7 +11,9 @@ The **Inventory** tab is your character: the character panel, the [[Combat]] pan
 
 ## The character panel
 
-Armor Class (with how it's worked out), weight carried against your capacity, your coins, STR and DEX, and how many items you're attuned to.
+The panels above the inventory come with the campaign's game system (see [[Files]]). D&D 5e's character panel shows Armor Class (with how it's worked out), weight carried against your capacity, your coins, STR and DEX, and how many items you're attuned to out of your limit.
+
+With no game system, a small **Coins & load** bar shows your coin purse and the weight you carry instead.
 
 ![The character panel](images/character-panel.png)
 
@@ -54,7 +56,8 @@ The switch beside the close button hides the details and shows the icon at full 
 - **Display name**: your own name for this copy (e.g. *Dawnbringer* for a longsword). It's shown everywhere instead of the item's name, including to other players.
 - **Location**: move it into or out of a container (see [[Containers]]).
 - **Quantity**. Setting it to 0 removes the item.
-- **Equipped / worn** and **Attuned**, for items that can be. Attuning to more than 3 items warns you.
+- **Equipped / worn**, for items that can be.
+- The item's **states** you can switch, such as **Attuned** in D&D 5e, with your count against your limit (3 to begin with; the GM can change it). Going over warns you. A state can be locked while another is on (a curse that won't let go); then only the GM can change it. See [[Item States and Triggers]].
 - **Charges**, for items with them.
 - **Notes**: engravings, who gave it to you…
 - **Change icon**: pick a different icon or a drawing for this copy (see [[Drawn Icons]]).

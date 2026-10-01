@@ -7,7 +7,7 @@
 |---|---|---|
 | **Campaigns** | Your games (see [[Campaigns]]). | Edit, export, copy, delete. |
 | **Characters** | Every character, in every campaign. | Export, **move to another campaign**, copy, delete. |
-| **Game systems** | What a campaign plays: its templates, groups, features and catalog. D&D 5e (SRD 5.1) is built in; others are files to import. | Export; delete one you imported (once no campaign plays it). |
+| **Game systems** | What a campaign plays: its templates, groups, features, states, money, catalog and panels. D&D 5e (SRD 5.1) comes with Pack Rat, and so does **Slot Delve**, a small example system (not added unless you add it). Others are files to import. | Export, remove (once no campaign plays it); **Add** one that comes with Pack Rat. |
 | **Rule packages** | Custom items and templates, shared by the campaigns that use them. | Rename, export, copy, delete, and **New**. |
 | **Drawings** | Icons drawn in the icon editor, kept as SVG (see [[Drawn Icons]]). | Export, delete. |
 | **Shops** | Each campaign's shops. | Delete. |
@@ -30,3 +30,13 @@ Exports carry the pictures they use, so a character's maps and card faces come a
 ## Where it's kept
 
 The size at the top is your data, not counting pictures. On the Windows app it's kept in `%APPDATA%\PackRat\my-data`; see [[Settings and Backups]] for the others.
+
+## Game systems
+
+A game system is what a campaign plays. Remove one you don't use. One that comes with Pack Rat stays listed as *not added*, with **Add** to bring it back. Importing a campaign that plays D&D 5e adds 5e back if you'd removed it.
+
+**Slot Delve** is a made-up example, deliberately unlike D&D 5e: inventory slots instead of pounds, the silver standard, armor points instead of Armor Class, and a Referee instead of a GM. Add it and choose it for a campaign to see how different a system can be.
+
+![Slot Delve's inventory](images/slot-delve.png)
+
+To make your own, see [[Writing a Game System]].

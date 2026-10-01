@@ -13,6 +13,7 @@
 **Making things**
 - [[Catalog and Custom Items]]
 - [[Item Features]]
+- [[Item States and Triggers]]
 - [[Drawn Icons]]
 
 **Playing together**
@@ -25,6 +26,7 @@
 **Everything else**
 - [[Settings and Backups]]
 - [[Files]]
+- [[Writing a Game System]]
 - [[Troubleshooting]]
 
 [Download Pack Rat](https://github.com/jonathansatterthwaite-stack/pack-rat/releases/latest)

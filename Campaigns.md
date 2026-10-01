@@ -1,5 +1,5 @@
 
-A **campaign** is one game: its characters, its shops, the GM's controls and starting GM values, and its rules settings. Play several campaigns on one device and switch between them; each keeps its own.
+A **campaign** is one game: its game system, its characters, its shops, the GM's controls and starting GM values, and its rules settings. Play several campaigns on one device and switch between them; each keeps its own.
 
 The campaign you're playing shows above your character's name at the top of the screen.
 
@@ -15,7 +15,7 @@ In a party the GM chooses the campaign, so it can't be switched there (see [Camp
 
 ![Campaigns](images/campaigns.png)
 
-Each campaign shows its characters, the rule packages it uses, its shops and controls, and when it was last played.
+Each campaign shows its game system, its characters, the rule packages it uses, its shops and controls, and when it was last played. A campaign whose system you haven't got (one imported from someone else) says so.
 
 - **Play this campaign** switches to it.
 - **Edit** changes its name, notes, rules and rule packages.
@@ -29,8 +29,8 @@ Each campaign shows its characters, the rule packages it uses, its shops and con
 
 ![Editing a campaign](images/campaign-edit.png)
 
-- **Rules**: encumbrance (standard, variant or off) and whether coins have weight. They're per campaign.
-- **Game system**: what the campaign plays (its templates, item groups and catalog). D&D 5e is built in; another, imported from a file in [[Files]], can be chosen here. Items already made keep their details if it changes.
+- **Game system**: what the campaign plays: its templates, item groups, catalog, money, weight unit and panels, or **No game system**. D&D 5e comes with Pack Rat; add others in [[Files]]. Each campaign keeps its own, so switching campaigns switches the system with it. Items already made keep their details if it changes.
+- **Rules**: whether coins have weight (when the system's coins weigh anything), and the settings the system uses (D&D 5e: encumbrance, standard, variant or off). They're per campaign.
 - **Rule packages** hold custom items and templates, and are shared between campaigns: your homebrew sword can be in every campaign, or only the one it belongs to. Tick the packages a campaign uses; its catalog shows their items. **New items here** picks the package new custom items and templates go into.
 
 Make, rename, copy, export and delete packages in **Settings → Files**. Items already in inventories keep working if their package is switched off or deleted.

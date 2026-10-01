@@ -38,13 +38,16 @@ A template decides an item's fields and what its items can do. The built-in temp
 
 - **Name**, **Group** (where its items show in the filters), **Categories** (and what they're called) and **Colour**.
 - **Fields**: text, long text, number, yes/no, a choice list, tags or dice. A copy starts with the fields of the template it came from; change or remove any of them. Every item also has a name, icon, picture, cost, weight, description and so on.
-- **Features**: what its items start able to do (see [[Item Features]]). **Yes** means items start with it and each can be changed; **Always** means every item has it, with its fields among the template's own (as a weapon's damage is). Spiked armor can be Armor, always, and a Weapon too.
+- **Features**: what its items start able to do (see [[Item Features]]).
+- **States** and **Triggers**: which states its items start with a tab for (identified, attuned, cursed…), and the triggers they start with (see [[Item States and Triggers]]). **Yes** means items start with it and each can be changed; **Always** means every item has it, with its fields among the template's own (as a weapon's damage is). Spiked armor can be Armor, always, and a Weapon too.
 
 ![Templates](images/catalog-templates.png)
 
 ![Editing a template](images/template-editor.png)
 
 - **Copy** on any template starts a new one from it (**New template** asks which to copy, or offers a blank one).
+- **Example templates** from the game system you haven't got show with dashed edges: **Add to my templates** adds one. D&D 5e's are *Spell Scroll*, *Gemstone* and *Cursed Item*.
+- With **no game system** there's one plain template, *Item*, to make others from.
 - **New item** on a template makes an item with it.
 
 ## Colours

@@ -1,6 +1,6 @@
 # Pack Rat user guide
 
-Pack Rat is an inventory manager for D&D 5e. Keep track of what your character carries, where it is and what it weighs. Use it on your own, or run a party where everyone at the table has their own inventory, trades items and buys from the GM's shops.
+Pack Rat is an inventory manager for tabletop RPGs, with D&D 5e built in. Keep track of what your character carries, where it is and what it weighs. Use it on your own, or run a party where everyone at the table has their own inventory, trades items and buys from the GM's shops.
 
 ![The inventory, with the character panel and a backpack](images/inventory-list.png)
 
@@ -29,6 +29,7 @@ See [[Getting Started]] for installing and your first character.
 **Making things**
 - [[Catalog and Custom Items]]: the item catalog, custom items, templates and colours.
 - [[Item Features]]: what an item can do: hold things, hold liquid, charges, attunement…
+- [[Item States and Triggers]]: attuned, identified, cursed: what an item becomes in each state, and what happens by itself.
 - [[Drawn Icons]]: draw your own icons, including live ones that show how full a bag is or tell the time.
 
 **Playing together**
@@ -40,7 +41,8 @@ See [[Getting Started]] for installing and your first character.
 
 **Everything else**
 - [[Settings and Backups]]: your role, player mode, rules options, backups.
-- [[Files]]: everything you've made: export, copy, move, delete, import.
+- [[Files]]: everything you've made, and game systems: export, copy, move, delete, import.
+- [[Writing a Game System]]: for other games: templates, states, money, panels.
 - [[Troubleshooting]]: install warnings, joining problems, where your data is.
 
 Pack Rat includes material from the System Reference Document 5.1 by Wizards of the Coast LLC (CC BY 4.0). It's an unofficial fan tool.

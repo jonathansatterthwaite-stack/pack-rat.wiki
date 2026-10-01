@@ -25,9 +25,10 @@ The current campaign's characters: make, rename, export, duplicate and delete th
 
 Rules are per campaign (also in **Campaigns → Edit**).
 
-- **Encumbrance**: *Standard* (you can carry STR × 15 lb), *Variant* (slower at STR × 5 and heavily encumbered at STR × 10), or *Off*.
-- **Carry multiplier**: ×½ for Tiny creatures up to ×8 for Gargantuan ones; ×2 for Large creatures or Powerful Build. It's per character.
-- **Coins have weight**: 50 coins to the pound.
+- **Game system**: the campaign's (tap to change it in the campaign's Edit).
+- **Encumbrance** (D&D 5e): *Standard* (you can carry STR × 15 lb), *Variant* (slower at STR × 5 and heavily encumbered at STR × 10), or *Off*.
+- **Carry multiplier** (D&D 5e): ×½ for Tiny creatures up to ×8 for Gargantuan ones; ×2 for Large creatures or Powerful Build. It's per character.
+- **Coins have weight**: 50 coins to the pound in D&D 5e (shown only when the system's coins weigh something).
 
 ## Backups
 
