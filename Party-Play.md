@@ -1,13 +1,13 @@
 
 In a party, everyone at the table uses Pack Rat on their own phone or laptop, with their own inventory. Players see each other, [[trade|Trading]] items and coins, and buy from the GM's [[Shops]]. It works over your home Wi-Fi: nothing goes over the internet.
 
-## Hosting (usually the GM)
+## Hosting
 
 In the Windows or Android app, go to **Settings → Host a party** and press **Start hosting**.
 
 ![Hosting and joining, in the app's Settings](images/settings-app.png)
 
-The **Party** tab then shows the address for everyone else to open, with a QR code.
+The **Party** tab then shows the address for everyone else to open, with a QR code, the campaign being played, and the **devices** in the party.
 
 ![The Party tab](images/party-tab.png)
 
@@ -40,6 +40,8 @@ Players with characters already on their device choose which to play, can make a
 - **Several characters**: bring more with **Bring a character**, and switch between them with the name at the top.
 - **Removing players**: the host can remove a player who isn't connected, with the bin button on their card. Their own device keeps its copy, and the host can download a backup of it first.
 
-The GM also gets a **GM values** tab on the Party screen: see [[GM Values]].
+## The GM
+
+The host is the GM until it makes another device a GM (**Make GM** on the Party tab's devices). The GM needn't play a character, and needn't be the host. GMs get the **GM** tab: every player at a glance, GM values and controls. They also choose the campaign the party plays. See [[Running the Game]].
 
 There are no passwords, so only host on a network you trust.

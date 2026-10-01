@@ -1,5 +1,5 @@
 
-Shops are run by the host (usually the GM). In a party, players see the open shops on their own devices and buy with their character's coins. On your own, you can make shops for yourself too.
+Shops are run by the GM, and belong to a [[campaign|Campaigns]]: prepare them before the session, and they go to the party when the GM loads the campaign. In a party, players see the open shops on their own devices and buy with their character's coins. On your own, you can make shops for yourself too.
 
 ![Shops](images/shops.png)
 
@@ -25,7 +25,7 @@ If a shop buys from players, it has a **Sell items to…** button. It lists what
 - Containers have to be emptied first. A deck of cards sells with its cards.
 - Some shopkeepers pay part in smaller coins (see *Small change* below).
 
-## Running a shop (the host)
+## Running a shop (the GM)
 
 **New shop** (or **Edit** on a shop) opens the shop editor.
 
@@ -53,6 +53,6 @@ The most specific rule wins.
 
 ### The stockroom
 
-What players sell goes to the shop's **stockroom**, which only the host sees. From there, **Put on shelf** (adding to that item's stock, or as a new item at a price you choose) or **throw it out**.
+What players sell goes to the shop's **stockroom**, which only GMs see. From there, **Put on shelf** (adding to that item's stock, or as a new item at a price you choose) or **throw it out**.
 
-Shops are kept with the host, so you can prepare them before a session.
+In a party, shops are kept by the host, in the save of the campaign being played.

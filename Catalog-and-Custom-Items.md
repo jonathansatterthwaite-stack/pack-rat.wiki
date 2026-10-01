@@ -14,7 +14,7 @@ The **Catalog** tab lists every item you can add: the core equipment from the Sy
 
 Make a homebrew weapon, a family heirloom, or a +1 version of something from the catalog:
 
-- **New custom item** (Catalog) or **New item** (Custom tab), then pick a template.
+- **New custom item** (Catalog → Items) or **New item** (Catalog → My items), then pick a template.
 - **Customize** on any catalog item makes an editable copy of it.
 - **Save as custom** in an inventory item's details makes it reusable.
 
@@ -24,17 +24,19 @@ The form shows the fields for the item's type (damage for weapons, AC for armor�
 
 Changing a custom item doesn't change copies already in inventories. To change one copy, use **Edit** in its details.
 
-## The Custom tab
+## My items, Drawings and Templates
 
-![The Custom tab](images/custom-tab.png)
+The Catalog tab has four sub-tabs: **Items** (the catalog), **My items**, **Drawings** (icons you've drawn: see [[Drawn Icons]]) and **Templates**.
 
-- **My items**: your custom items.
-- **Drawings**: icons you've drawn (see [[Drawn Icons]]).
-- **Templates**: the built-in types and your own templates.
+![My items](images/catalog-my-items.png)
+
+Custom items come in **rule packages**, shared between [[campaigns|Campaigns]]: **My items** lists the packages this campaign uses, each with its items. New items go into the package marked *new items go here* (or use a package's own **New**). Make, rename and export packages in [[Files]].
 
 ## Templates
 
-A template decides an item's fields. Your own templates build on a base type (so a *Firearm* template based on Weapon still counts as a weapon in the Combat panel) and add fields of your own: text, long text, number, yes/no, a choice list, tags or dice.
+A template decides an item's fields. Templates belong to rule packages too. Your own templates build on a base type (so a *Firearm* template based on Weapon still counts as a weapon in the Combat panel) and add fields of your own: text, long text, number, yes/no, a choice list, tags or dice.
+
+![Templates](images/catalog-templates.png)
 
 ![Editing a template](images/template-editor.png)
 

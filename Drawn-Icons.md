@@ -5,7 +5,7 @@ The icon editor is [svg-lay-tool](https://github.com/jonathansatterthwaite-stack
 
 ## Drawing an icon
 
-When editing an item, **Draw…** next to its icon opens the editor. **Edit drawing…** changes an item's existing drawing. You can also start one in **Custom → Drawings → New drawing**.
+When editing an item, **Draw…** next to its icon opens the editor. **Edit drawing…** changes an item's existing drawing. You can also start one in **Catalog → Drawings → New drawing**.
 
 ![The icon editor](images/icon-editor.png)
 
@@ -40,7 +40,7 @@ Examples:
 - A clock hand: a group's **rotation** bound to `seconds * 6`, anchored at its base.
 - Arrows in a quiver: each arrow's **visible** bound to `qty >= 1`, `qty >= 2` and so on.
 
-![Live icons in the drawings library: a cursed blade, a clock and a waterskin](images/custom-tab.png)
+![Live icons in the drawings library: a cursed blade, a clock and a waterskin](images/catalog-drawings.png)
 
 A variable can also be a formula of its own (press **ƒ** on its card), e.g. `angle = seconds * 6`.
 
@@ -54,7 +54,7 @@ Variables whose names start with `gm_` are set by the GM during a party: **+ GM 
 
 ## The drawings library
 
-**Custom → Drawings** keeps every drawing.
+**Catalog → Drawings** keeps every drawing, shared by all your campaigns.
 
 - Give one to any item with **Choose…** next to its icon (your drawings come first).
 - **Edit** a drawing and the items using it update too. Editing one that other items share, from an item, asks whether to change it everywhere or just there.

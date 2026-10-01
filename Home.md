@@ -24,6 +24,7 @@ See [[Getting Started]] for installing and your first character.
 - [[Coins]]: the coin purse, buying, selling and change.
 - [[Sets and Drawing Cards]]: decks of cards and other sets, drawing at random.
 - [[Writing and Pictures]]: letters, books, maps and handouts.
+- [[Campaigns]]: several games on one device, each with its own characters, shops and rules.
 
 **Making things**
 - [[Catalog and Custom Items]]: the item catalog, custom items, templates and colours.
@@ -32,12 +33,14 @@ See [[Getting Started]] for installing and your first character.
 
 **Playing together**
 - [[Party Play]]: hosting and joining a party on your network.
+- [[Running the Game]]: the GM: preparing campaigns, the players at a glance, host and GM roles.
 - [[Trading]]: swapping items and coins with other players.
 - [[Shops]]: the GM's shops: buying, selling, stock and money.
 - [[GM Values]]: numbers the GM sets that change players' drawn icons (a blade's curse, a lantern's fuel).
 
 **Everything else**
-- [[Settings and Backups]]: player mode, rules options, exporting and importing.
+- [[Settings and Backups]]: your role, player mode, rules options, backups.
+- [[Files]]: everything you've made: export, copy, move, delete, import.
 - [[Troubleshooting]]: install warnings, joining problems, where your data is.
 
 Pack Rat includes material from the System Reference Document 5.1 by Wizards of the Coast LLC (CC BY 4.0). It's an unofficial fan tool.

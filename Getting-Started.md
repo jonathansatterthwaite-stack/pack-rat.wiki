@@ -13,7 +13,7 @@ To update the Windows or Android app, download the new version the same way. You
 
 ## Your first character
 
-Pack Rat starts with a blank character called *Adventurer*. Tap the name at the top to switch characters, or go to **Settings → Characters** to rename it or make more.
+Pack Rat starts with a campaign called *My campaign* and a blank character called *Adventurer*. Tap the name at the top to switch characters (or [[campaigns|Campaigns]]), or go to **Settings → Characters** to rename it or make more.
 
 1. Set **STR** and **DEX** in the character panel. They drive your carrying capacity, Armor Class and attacks.
 2. Open the **Catalog** tab and add your starting gear. An equipment pack (e.g. *Explorer's Pack*) can be unpacked straight into a backpack: see [[Containers]].
@@ -27,11 +27,11 @@ Pack Rat starts with a blank character called *Adventurer*. Tap the name at the 
 | Tab | What's there |
 |---|---|
 | **Inventory** | Your character: stats, attacks and everything carried. See [[Your Inventory]]. |
-| **Catalog** | Every item you can add, from the SRD 5.1, plus your own. See [[Catalog and Custom Items]]. |
-| **Custom** | Your custom items, drawings and templates. |
+| **Catalog** | Every item you can add, from the SRD 5.1, plus your own: **Items**, **My items**, **Drawings** and **Templates**. See [[Catalog and Custom Items]]. |
 | **Shops** | Shops to buy from and sell to. See [[Shops]]. |
-| **Party** | Only in a party: the other players, trades and the GM's tools. See [[Party Play]]. |
-| **Settings** | Characters, rules options, player mode, backups and this guide. See [[Settings and Backups]]. |
+| **GM** | Only for GMs: the players at a glance, GM values and controls. See [[Running the Game]]. |
+| **Party** | Only in a party: the other players, trades, and for the host the devices. See [[Party Play]]. |
+| **Settings** | **Settings** (role, characters, rules, backups, this guide), **Campaigns** and **Files**. See [[Settings and Backups]], [[Campaigns]] and [[Files]]. |
 
 On a phone the tabs are along the bottom.
 
