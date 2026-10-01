@@ -5,7 +5,7 @@ When editing an item, the **Features** panel (above the description) lists them.
 
 ![The Features panel](images/item-features.png)
 
-Items start with the features their kind usually has: a backpack is a container, paper can be written in, arrows come in bundles.
+Items start with the features their template gives them (see [[Catalog and Custom Items]]): a backpack is a container, a sword is a weapon, arrows come in bundles. Some come from what the item is like too: paper can be written in. A template's **always** features (a weapon's Weapon) aren't in the panel: their settings are with the item's own fields.
 
 | Feature | What it does | Settings |
 |---|---|---|
@@ -16,8 +16,13 @@ Items start with the features their kind usually has: a backpack is a container,
 | **Writing** | Can be written in and read. See [[Writing and Pictures]]. | Author, and the text. |
 | **Picture** | Just an image, viewed full screen with zoom. | The pictures. (An item has Writing or Picture, not both.) |
 | **Charges** | Has charges that get used up and recharge. | Maximum charges, and how it recharges (e.g. *1d6+1 at dawn*). |
+| **Equippable** | Can be equipped (or worn): the sword or shield button on its row. | None. |
+| **Stacks** | Identical copies share one row with a count (5 rations), rather than a row each. | None. |
 | **Attunement** | Needs attunement to use. | None: attune to it in its details. |
 | **Armor bonus** | Adds to your Armor Class while worn. | The bonus. |
 | **Bundle** | Sold in bundles, like 20 arrows: cost and weight are per bundle. | Bundle size. |
+| **Weapon** (D&D 5e) | Used to attack: shows in the [[Combat]] panel. | Melee or ranged, damage, damage type, properties, magic bonus. |
+| **Armor** (D&D 5e) | Worn for Armor Class: a suit of armor, or a shield. | Base AC, Dex modifier, Strength needed, stealth disadvantage, magic bonus. |
+| **Ammunition** (D&D 5e) | Fired by a weapon: listed with it in the Combat panel, and goes in quivers and cases. | Magic bonus. |
 
 Unticking a feature removes its settings from the item when you save.

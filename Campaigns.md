@@ -30,6 +30,7 @@ Each campaign shows its characters, the rule packages it uses, its shops and con
 ![Editing a campaign](images/campaign-edit.png)
 
 - **Rules**: encumbrance (standard, variant or off) and whether coins have weight. They're per campaign.
+- **Game system**: what the campaign plays (its templates, item groups and catalog). D&D 5e is built in; another, imported from a file in [[Files]], can be chosen here. Items already made keep their details if it changes.
 - **Rule packages** hold custom items and templates, and are shared between campaigns: your homebrew sword can be in every campaign, or only the one it belongs to. Tick the packages a campaign uses; its catalog shows their items. **New items here** picks the package new custom items and templates go into.
 
 Make, rename, copy, export and delete packages in **Settings → Files**. Items already in inventories keep working if their package is switched off or deleted.

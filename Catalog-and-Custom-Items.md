@@ -34,13 +34,17 @@ Custom items come in **rule packages**, shared between [[campaigns|Campaigns]]: 
 
 ## Templates
 
-A template decides an item's fields. Templates belong to rule packages too. Your own templates build on a base type (so a *Firearm* template based on Weapon still counts as a weapon in the Combat panel) and add fields of your own: text, long text, number, yes/no, a choice list, tags or dice.
+A template decides an item's fields and what its items can do. The built-in templates come with the campaign's game system (see [[Files]]); your own belong to rule packages. Make one by **copying** any template, built-in or yours (a *Firearm* copied from Weapon is still a weapon in the Combat panel), or start from a blank one. In the editor:
+
+- **Name**, **Group** (where its items show in the filters), **Categories** (and what they're called) and **Colour**.
+- **Fields**: text, long text, number, yes/no, a choice list, tags or dice. A copy starts with the fields of the template it came from; change or remove any of them. Every item also has a name, icon, picture, cost, weight, description and so on.
+- **Features**: what its items start able to do (see [[Item Features]]). **Yes** means items start with it and each can be changed; **Always** means every item has it, with its fields among the template's own (as a weapon's damage is). Spiked armor can be Armor, always, and a Weapon too.
 
 ![Templates](images/catalog-templates.png)
 
 ![Editing a template](images/template-editor.png)
 
-- **Extend** on a built-in type starts a template from it.
+- **Copy** on any template starts a new one from it (**New template** asks which to copy, or offers a blank one).
 - **New item** on a template makes an item with it.
 
 ## Colours
