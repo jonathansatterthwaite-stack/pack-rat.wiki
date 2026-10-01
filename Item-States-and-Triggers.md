@@ -16,9 +16,10 @@ An item can have a **layer** for each state: what changes while it's in that sta
 
 - A layer can change any field (name, description, cost, weight, an AC bonus…), turn features on (*Charges*, while attuned), and **lock** other states: while it's on, only the GM can change them.
 - Everything uses the item **as it is now**: its name, weight and your load, what it's worth and sells for, and the panels (its AC bonus counts once it's identified).
-- Its details show the layers that aren't on below, faded: **Needs: Attuned** for states you switch, **When Identified** for the GM's. You can see what you could unlock.
+- Its details show the layers that aren't on below, faded: **Needs: Attuned** for the states you switch, so you can see what you could unlock. What the GM's states would bring (identified, cursed) isn't shown to players, since it would give the item away. The GM sees those too, marked *only the GM sees this*.
+- A change takes effect at once, even with the item's details open: attune to a cursed ring and the curse takes hold (and locks Attuned) before you can untick it.
 
-![An item's details, with its other states faded](images/item-states.png)
+![An item's details on the GM's device, with its other states faded](images/item-states.png)
 
 ### Editing layers
 
