@@ -98,7 +98,7 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
 
 **Item types:** an item's `type` is the id of the template it was made from. Items made from a copy of a template also keep `template`.
 
-## States, layers and triggers
+## States, layers and rules
 
 **States** are what an item in an inventory can be:
 
@@ -131,24 +131,41 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
 - The item as it is now is the item plus the layers of its states that are on, in the order the system lists its states.
 - Everything uses the item as it is now: names, weight, value, sale prices, features and panels.
 
-**Triggers** are on items or templates:
+**Rules** are on items or templates, under `triggers`:
 
 ```json
 "triggers": [
-  { "on": "acquired", "do": [{ "set": "cursed", "to": true }], "message": "It feels heavier." },
-  { "on": "on:attuned", "if": { "state": "identified", "is": false }, "do": [{ "set": "cursed", "to": true }] }
+  { "when": "becomes", "test": [{ "value": "item.charges", "op": "=", "to": 0 }],
+    "do": [{ "set": "item.state.cursed", "to": 1 }], "message": "The wand crumbles to dust." },
+  { "when": "while", "every": 1, "test": [{ "value": "item.equipped", "op": "=", "to": 1 }],
+    "do": [{ "add": "local.heat", "by": 1 }] },
+  { "when": "acquired", "if": [{ "value": "item.state.identified", "op": "=", "to": 0 }],
+    "do": [{ "set": "item.state.cursed", "to": "on" }] }
 ]
 ```
 
-- **`on`:**
+- **`when`:**
+  - `becomes`: once, as all the conditions in `test` turn true (whatever changed them: the player, the GM, a trade, another rule, a value moving over time);
+  - `while`: every `every` seconds (default 1) while they all hold;
   - `acquired`: it enters a character's inventory (added, bought, given or traded);
-  - `on:<state>` or `off:<state>`;
   - `equipped`, `unequipped`.
-- **`if`:** optional; `{ "state": key, "is": true or false }`.
-- **`do`:** turns states on or off.
+- **A condition:** `{ "value": address, "op": op, "to": … }`.
+  - `op`: `=`, `!=`, `<`, `<=`, `>`, `>=`, or `between` (with `to2`).
+  - `to`: a number, `on` or `off`, one of the value's `choices` by name, or a formula.
+  - Addresses: `item.state.<key>` (1 on, 0 off), `item.charges`, `item.qty`, `item.equipped`, `item.fill`, `item.worth`, `item.weight`, `char.count.<state>`, `char.limit.<state>`, `char.stat.<key>`, `char.carried`, `local.<name>` (the item's Local value, else its character's), `char.local.<name>`, `global.<name>`.
+- **`if`:** optional conditions that must also hold when it fires.
+- **`do`:** actions:
+  - `{ "set": address, "to": … }`: a state, charges or a Local value (`to` as for conditions);
+  - `{ "add": address, "by": … }`: charges or a Local value (negative takes away);
+  - `{ "change": "local.<name>", "rate": n, "until": n }`: a Local value moving over time (`until` optional);
+  - `{ "message": text }`.
+  - Rules can't set Global values: those are the GM's.
+- **Formulas:** numbers and addresses, `+ - * / % ^`, brackets, and `min max clamp abs round floor ceil sqrt`: `"local.heat / 10"`.
 - **`message`:** shown to the player.
 
-Triggers run on the device that owns the character, after every change. A chain stops after 10 steps.
+Older triggers still work: `{ "on": "acquired" | "on:<state>" | "off:<state>" | "equipped" | "unequipped", "if": { "state": key, "is": true or false }, "do": [{ "set": key, "to": true or false }], "message": … }`.
+
+Rules run on the device that owns the character, after every change, and `while` rules on a 4-a-second tick. A chain of state changes stops after 10 steps; a rule firing over and over (two rules undoing each other) is held back.
 
 ## Values
 
@@ -267,6 +284,7 @@ Panels are your system's own screens:
   - `setStat` (`{ key, value }`);
   - `equip` (`{ uid, on }`);
   - `setState` (`{ uid, key, on }`, with limits and locks applied);
+  - `setValue` (`{ name, uid?, value }`): one of the character's Local values, or an item's own with `uid`; `null` clears it. Players can't set states' limits (`attuneSlots`), only the GM can;
   - `changeQty` (`{ uid, delta }`);
   - `openItem` (`{ uid }`);
   - `openCoins`.

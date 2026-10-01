@@ -59,7 +59,7 @@ The switch beside the close button hides the details and shows the icon at full 
 - **Location**: move it into or out of a container (see [[Containers]]).
 - **Quantity**. Setting it to 0 removes the item.
 - **Equipped / worn**, for items that can be.
-- The item's **states** you can switch, such as **Attuned** in D&D 5e, with your count against your limit (3 to begin with; the GM can change it). Going over warns you. A state can be locked while another is on (a curse that won't let go); then only the GM can change it. See [[Item States and Triggers]].
+- The item's **states** you can switch, such as **Attuned** in D&D 5e, with your count against your limit (3 to begin with; the GM can change it). Going over warns you. A state can be locked while another is on (a curse that won't let go); then only the GM can change it. See [[Item States and Rules]].
 - **Charges**, for items with them.
 - **Notes**: engravings, who gave it to you…
 - **Change icon**: pick a different icon or a drawing for this copy (see [[Drawn Icons]]).

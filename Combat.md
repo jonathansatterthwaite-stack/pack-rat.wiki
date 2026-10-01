@@ -24,4 +24,4 @@ Tap the arrow on the panel to collapse it; its header still lists your equipped 
 
 ## Armor Class
 
-The character panel works out your AC from the armor and shield you wear, your DEX (limited by medium and heavy armor), magic bonuses, and items with an **Armor bonus** (a *Ring of Protection*, say: see [[Item Features]]). Items that need attunement only count while you're attuned. It uses each item as it is now: an AC bonus that comes with being identified only counts once it is (see [[Item States and Triggers]]). It warns you when your STR is too low for your armor, or when it gives disadvantage on Stealth.
+The character panel works out your AC from the armor and shield you wear, your DEX (limited by medium and heavy armor), magic bonuses, and items with an **Armor bonus** (a *Ring of Protection*, say: see [[Item Features]]). Items that need attunement only count while you're attuned. It uses each item as it is now: an AC bonus that comes with being identified only counts once it is (see [[Item States and Rules]]). It warns you when your STR is too low for your armor, or when it gives disadvantage on Stealth.

@@ -38,7 +38,7 @@ Panels for setting values in play, the **Values** themselves, and **Connections*
 
 ### Players
 
-Every character in the party at a glance, as the game system sums them up (D&D 5e: Armor Class, weight carried against capacity, attunement, STR and DEX, and equipped weapons with their to-hit and damage), and their coins. Each card's inventory has the usual sort, list or tiles, and filters. Each card has the character's **limits** the GM sets: D&D 5e's **Attunement slots** (3 unless you change it). The wand button on an item sets its **states**: On, Off, or the player's choice (identify it, curse it, lift a curse). See [[Item States and Triggers]]. **Inventory** opens their whole inventory, grouped by container. The search box finds an item on anyone.
+Every character in the party at a glance, as the game system sums them up (D&D 5e: Armor Class, weight carried against capacity, attunement, STR and DEX, and equipped weapons with their to-hit and damage), and their coins. Each card's inventory has the usual sort, list or tiles, and filters. Each card has the character's **limits** the GM sets: D&D 5e's **Attunement slots** (3 unless you change it). The wand button on an item sets its **states**: On, Off, or the player's choice (identify it, curse it, lift a curse). See [[Item States and Rules]]. **Inventory** opens their whole inventory, grouped by container. The search box finds an item on anyone.
 
 ![The GM's players view](images/gm-players.png)
 

@@ -13,7 +13,7 @@
 **Making things**
 - [[Catalog and Custom Items]]
 - [[Item Features]]
-- [[Item States and Triggers]]
+- [[Item States and Rules]]
 - [[Drawn Icons]]
 
 **Playing together**

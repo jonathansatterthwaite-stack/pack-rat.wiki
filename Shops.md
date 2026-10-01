@@ -59,7 +59,7 @@ Tick **This shop buys items from players** and set:
 - an offer for each **item type** (e.g. 100% for gems);
 - offers for **specific items**: their own %, or a fixed price (2 gp per wolf pelt, even though pelts have no list price).
 
-An item sells for what it's worth **as it is now**: an identified gem for its real value, a cursed item for whatever its curse says (see [[Item States and Triggers]]).
+An item sells for what it's worth **as it is now**: an identified gem for its real value, a cursed item for whatever its curse says (see [[Item States and Rules]]).
 
 The most specific rule wins.
 

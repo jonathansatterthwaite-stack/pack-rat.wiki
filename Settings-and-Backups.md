@@ -13,6 +13,10 @@ Under it, **Rename** sets what this device is called in parties (the host sees d
 
 **Open the guide** at the top of Settings opens this wiki.
 
+## Animations
+
+How smoothly moving icons animate on this device: clocks, and icons following a value as it changes (see [[Drawn Icons]]). **Smooth**, **Balanced** (to start with), **Low** or **Off** (they show still). Only icons on screen animate, and Pack Rat slows them down by itself when the device is busy (many moving icons at once), then speeds them up again: they get choppier, never slower, and the rest of the app stays quick.
+
 ## Player mode
 
 For players whose gear comes from the GM, shops and trades. It hides the **Catalog** and **Custom** tabs and item editing. Players can still rename their copies (**Display name**) and write in paper and books. It's set per device.

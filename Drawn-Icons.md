@@ -31,8 +31,9 @@ In the editor's **Variables** tab, a layer can be **bound** to a formula: its po
 | `pieces`, `piecesTotal` | A set's pieces still in it, and all of them. |
 | `equipped`, `attuned` | 1 when equipped or attuned, else 0. |
 | `worth`, `weight` | In gp and lb, with anything inside. |
+| `dt` | Seconds since the icon was last drawn (0 the first time). |
 
-The time is always there too: `hours12`, `minutes`, `seconds`, `time` and more, so a clock keeps the real time. Formulas can use `+ - * /`, comparisons, `a ? b : c`, and functions like `min`, `max`, `clamp`, `lerp`, `map` and `sin`. The **Functions** list in the tab explains each one.
+The time is always there too: `hours12`, `minutes`, `seconds`, `time` and more, so a clock keeps the real time. Icons that use the time animate while they're on screen, as smoothly as the **Animations** setting allows (see [[Settings and Backups]]); ones showing only whole hours, minutes or seconds redraw once a second. Icons reading a value that's changing over time move with it (see [[GM Controls]]). Formulas can use `+ - * /`, comparisons, `a ? b : c`, and functions like `min`, `max`, `clamp`, `lerp`, `map` and `sin`. The **Functions** list in the tab explains each one.
 
 Examples:
 

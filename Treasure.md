@@ -15,7 +15,7 @@ Hoards belong to the campaign, on the GM's device.
 
 ### Giving a hoard
 
-**Give to** a character on this device (in a party, the ones you play): everything moves into their inventory, containers and all. Loose items join matching stacks, coins add to theirs, and the hoard is emptied (Undo takes it back). Items arrive as newly picked up, so their triggers fire: a cursed stone curses as it's taken (see [[Item States and Triggers]]).
+**Give to** a character on this device (in a party, the ones you play): everything moves into their inventory, containers and all. Loose items join matching stacks, coins add to theirs, and the hoard is emptied (Undo takes it back). Items arrive as newly picked up, so their rules fire: a cursed stone curses as it's taken (see [[Item States and Rules]]).
 
 ## Sharing a hoard out in a party
 

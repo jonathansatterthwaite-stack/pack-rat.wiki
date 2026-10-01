@@ -2,7 +2,7 @@ The GM tab's **Controls** is where a GM runs the game's moving parts. It has thr
 
 - **Panels**: your own grids of sliders, switches, buttons, dropdowns and maps for setting values in play.
 - **Values**: every value, and what it's set to.
-- **Connections**: what reacts to what: items' triggers and layers, the values they read, and what changes them.
+- **Connections**: what reacts to what: items' rules and layers, the values they read, and what changes them.
 
 ## Values: Global and Local
 
@@ -22,9 +22,19 @@ The **Values** tab lists every value Pack Rat knows of, from panels, drawings an
 
 A level without its own value says *inherited*. The **×** clears a value, so the level above applies again. Values change for everyone straight away.
 
+### Changing over time
+
+The **clock** button beside a value starts it changing by itself: so much **a second** (negative to go down), until it reaches where it **stops** (or never). A tide rising, a fuse burning down, a storm building.
+
+- While it changes, its row says how (*+0.5 a second, to 10*), with **Stop**: it keeps the value it has reached.
+- It's sent once. Every device works the value out from the time, so icons following it move smoothly for everyone, and it stops by itself.
+- Shops that follow a value use it as it is now. (A shop opening as a value crosses its line shows for players at the next update of the party.)
+- Rules can start an item's or character's Local value changing too (see [[Item States and Rules]]).
+- State limits (attunement slots) don't change over time.
+
 ## Panels
 
-A **panel** is a grid you fill with controls, arranged as suits you. Each control sets a value.
+A **panel** is a grid you fill with controls, arranged as suits you. Each control sets a value. While you drag a slider, a range slider, a polygon's handle or a board's pin, your own icons follow it at once; players' follow a few times a second, and again when you let go.
 
 ![A panel: page tabs, sliders, switches, buttons, a dropdown, a polygon and a range slider](images/gm-panel.png)
 
@@ -91,10 +101,10 @@ Panels belong to the campaign, on the GM's device (and in its backups), ready fo
 
 **Connections** lists every item that reacts to something, by character, and what joins it up:
 
-- its **triggers** in words ("When Attuned turns on: turn Cursed on");
-- its **layers** (see [[Item States and Triggers]]): on or off, and what each changes or locks;
+- its **rules** in words ("When Attuned turns on: turn Cursed on");
+- its **layers** (see [[Item States and Rules]]): on or off, and what each changes or locks;
 - what it **reads**, with the values now;
-- what's **set** on it, and what **changes** it: the player, your state menu, its triggers, a panel's controls;
+- what's **set** on it, and what **changes** it: the player, your state menu, its rules, a panel's controls;
 - what it **shows**: its live icon, what it is now.
 
 Below that, **What each Global value reaches**: for each, the items that read it, the shops that follow it, and the controls that set it. Look here before moving a dial.
@@ -111,4 +121,6 @@ Drawings made before Global and Local values used `gm_` names (`gm_curse`). They
 
 ## Preparing, and in a party
 
-Outside a party, with the GM role (see [[Running the Game]]), values are the campaign's **starting values**: they go to the party when you load the campaign into it, and your own icons show them meanwhile. In a party, the host keeps them, and every device sees changes as they happen. Only GMs see the Controls tab.
+Outside a party, with the GM role (see [[Running the Game]]), values are the campaign's **starting values**: they go to the party when you load the campaign into it, and your own icons show them meanwhile. A value changing over time carries on from where it is. In a party, the host keeps them, and every device sees changes as they happen. Only GMs see the Controls tab.
+
+**Who sets what:** the GM sets any value. A player's device sets the Local values of its own characters and their items, through their items' rules and the game system's panels. Global values, the GM's state overrides and state limits (attunement slots) are the GM's only. Everyone in the party needs this version of Pack Rat on the host for that.

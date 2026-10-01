@@ -29,7 +29,7 @@ See [[Getting Started]] for installing and your first character.
 **Making things**
 - [[Catalog and Custom Items]]: the item catalog, custom items, templates and colours.
 - [[Item Features]]: what an item can do: hold things, hold liquid, charges, attunement…
-- [[Item States and Triggers]]: attuned, identified, cursed: what an item becomes in each state, and what happens by itself.
+- [[Item States and Rules]]: attuned, identified, cursed: what an item becomes in each state, and what happens by itself.
 - [[Drawn Icons]]: draw your own icons, including live ones that show how full a bag is or tell the time.
 
 **Playing together**
