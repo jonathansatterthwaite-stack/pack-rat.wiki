@@ -4,7 +4,7 @@ The GM tab's **Controls** is where a GM runs the game's moving parts. It has thr
 - **Values**: every value, and what it's set to.
 - **Connections**: what reacts to what: items' rules and layers, the values they read, and what changes them.
 
-For a simpler game, switch it all off for the campaign: Settings → Rules → **Rules, values and controls**.
+For a simpler game, switch it all off for the campaign: Settings → Campaigns → the campaign's **Rules** → **Rules, values and controls**.
 
 ## Values: Global and Local
 

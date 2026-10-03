@@ -1,21 +1,10 @@
+The Settings tab has three sub-tabs: **This device**, **[[Campaigns]]** and **[[Files]]**.
 
-The Settings tab has three sub-tabs: **Settings**, **[[Campaigns]]** and **[[Files]]**.
+- **This device**: settings for this phone or PC (below), the party, and this guide.
+- **Campaigns**: your games. The one you're playing shows its **characters** and **rules** (see [[Campaigns]]).
+- **Files**: everything you've made, backups (Import and Export everything) and erasing it all (see [[Files]]).
 
-![Settings](images/settings.png)
-
-## Role on this device
-
-**Player** or **GM**. As GM you can prepare each campaign's shops, controls and values, and treasure without hosting a party; see [[Running the Game]]. In a party, the host decides who's a GM.
-
-Under it, **Rename** sets what this device is called in parties (the host sees devices by name).
-
-## User guide
-
-**Open the guide** at the top of Settings opens this wiki.
-
-## Animations
-
-How smoothly moving icons animate on this device: clocks, and icons following a value as it changes (see [[Drawn Icons]]). **Smooth**, **Balanced** (to start with), **Low** or **Off** (they show still). Only icons on screen animate, and Pack Rat slows them down by itself when the device is busy (many moving icons at once), then speeds them up again: they get choppier, never slower, and the rest of the app stays quick.
+![This device](images/settings.png)
 
 ## Mode: Play or Edit
 
@@ -23,26 +12,41 @@ How smoothly moving icons animate on this device: clocks, and icons following a 
 
 **Edit** lets you make and change everything. It's set per device. (This replaces Player mode: a device that had it on starts in Play.)
 
-## Characters
+## Role on this device
 
-The current campaign's characters: make, rename, export, duplicate and delete them. (Move one to another campaign in [[Files]].) Tap one to make it the active character (or use the name at the top of the screen).
+**Player** or **GM**. As GM you can prepare each campaign's shops, controls and values, and treasure without hosting a party; see [[Running the Game]]. In a party, the host decides who's a GM.
 
-## Rules
+In the same card, **Rename** sets what this device is called in parties (the host sees devices by name).
 
-Rules are per campaign (also in **Campaigns → Edit**).
+## Animations
 
-- **Rules, values and controls** (GM only): items' rules, Global and Local values, the GM's panels and Connections, and shops that follow values. Off, they're put away for everyone in the campaign, for a simpler game, and rules don't run (nor catch up when it's switched back on). Item states, layers and limits stay. In a party the host passes it on to everyone.
-- **Game system**: the campaign's (tap to change it in the campaign's Edit).
-- **Encumbrance** (D&D 5e): *Standard* (you can carry STR × 15 lb), *Variant* (slower at STR × 5 and heavily encumbered at STR × 10), or *Off*.
-- **Carry multiplier** (D&D 5e): ×½ for Tiny creatures up to ×8 for Gargantuan ones; ×2 for Large creatures or Powerful Build. It's per character.
-- **Coins have weight**: 50 coins to the pound in D&D 5e (shown only when the system's coins weigh something).
+How smoothly moving icons animate on this device: clocks, and icons following a value as it changes (see [[Drawn Icons]]). **Smooth**, **Balanced** (to start with), **Low** or **Off** (they show still). Only icons on screen animate, and Pack Rat slows them down by itself when the device is busy (many moving icons at once), then speeds them up again: they get choppier, never slower, and the rest of the app stays quick.
+
+## Party
+
+In the Windows and Android apps, **Host a party** and **Join someone else's party**; in a party, the address others join at, and **Stop hosting** or **Leave party**. In a browser, how to host one. See [[Party Play]].
+
+## User guide
+
+**Open the guide** opens this wiki.
+
+## Characters and rules
+
+They belong to a campaign, so they're on its card in **Settings → Campaigns** (see [[Campaigns]]):
+
+- **Characters**: make, rename, export, duplicate and delete the campaign's characters. Tap one to make it the active character (or use the name at the top of the screen). Move one to another campaign in [[Files]].
+- **Rules**: **Rules, values and controls** (GM only: items' rules, Global and Local values, the GM's panels and Connections, and shops that follow values; off, they're put away for everyone in the campaign, and rules don't run, nor catch up when it's switched back on; item states, layers and limits stay; in a party the host passes it on), the **Game system**, **Encumbrance** (D&D 5e: *Standard*, carry STR × 15 lb; *Variant*, slower at STR × 5 and heavily encumbered at STR × 10; or *Off*) and **Coins have weight** (50 coins to the pound in D&D 5e).
+
+A character's **Carry** multiplier (D&D 5e) is in the character panel, beside STR (see [[Your Inventory]]).
 
 ## Backups
 
-- **Export all** saves everything (every campaign, rule package and drawing, and the pictures) as a file.
-- The download button on a character exports just that character, with the pictures and templates its items use.
-- **Import** loads either kind of file. Importing a character adds it; importing everything replaces what's there (with Undo). Leave a party before restoring a full backup.
-- **Reset** erases everything.
+In **Settings → Files**:
+
+- **Export everything** saves everything (every campaign, rule package and drawing, and the pictures) as a file.
+- **Import a file** loads any Pack Rat file. Importing a character adds it; importing everything replaces what's there (with Undo). Leave a party before restoring a full backup.
+- The download button on a character (in Files, or on its campaign's card) exports just that character, with the pictures and templates its items use.
+- The **Data** card at the end says where everything is saved, and has **Erase everything on this device…**: every campaign, character, rule package and drawing. Export first: it can't be undone.
 
 Use Export and Import to move characters between devices.
 

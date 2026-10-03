@@ -79,7 +79,7 @@ Rules run on the device of the character who has the item: after every change, a
 
 Templates have **Rules** too: the rules their items start with.
 
-The GM can switch rules off for a whole campaign (Settings → Rules → **Rules, values and controls**): rules don't run, and don't catch up when switched back on. States and layers still work.
+The GM can switch rules off for a whole campaign (Settings → Campaigns, on the campaign's card: **Rules, values and controls**): rules don't run, and don't catch up when switched back on. States and layers still work.
 
 ## Examples
 

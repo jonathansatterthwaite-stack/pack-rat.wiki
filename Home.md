@@ -41,7 +41,7 @@ See [[Getting Started]] for installing and your first character.
 - [[Treasure]]: hoards and treasure tables; giving loot, or sharing it out among the players.
 
 **Everything else**
-- [[Settings and Backups]]: your role, Play or Edit mode, rules options, backups.
+- [[Settings and Backups]]: this device's mode, role and animations, where characters, rules and backups are.
 - [[Files]]: everything you've made, and game systems: export, copy, move, delete, import.
 - [[Writing a Game System]]: for other games: templates, states, money, panels.
 - [[Troubleshooting]]: install warnings, joining problems, where your data is.

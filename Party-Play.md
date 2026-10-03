@@ -3,7 +3,7 @@ In a party, everyone at the table uses Pack Rat on their own phone or laptop, wi
 
 ## Hosting
 
-In the Windows or Android app, go to **Settings → Host a party** and press **Start hosting**.
+In the Windows or Android app, go to **Settings → This device → Party → Host a party** and press **Start hosting**.
 
 ![Hosting and joining, in the app's Settings](images/settings-app.png)
 
@@ -22,7 +22,7 @@ Without the app, a PC with Python can host by running `start-party.bat` (or `pyt
 Players on the same Wi-Fi:
 
 - **In a browser**: open the address from the host's Party tab (e.g. `http://192.168.1.20:8765`), or point the phone's camera at the QR code.
-- **In the Windows or Android app**: **Settings → Join someone else's party**, then type the address or tap **Scan QR code**. The app remembers the party and reconnects whenever it opens, until you **Leave party**.
+- **In the Windows or Android app**: **Settings → This device → Party → Join someone else's party**, then type the address or tap **Scan QR code**. The app remembers the party and reconnects whenever it opens, until you **Leave party**.
 
 A new player is asked for their character's name.
 

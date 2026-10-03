@@ -21,7 +21,7 @@ Tap the arrow to collapse it. Closed, it still shows your coins (tap them to ope
 
 ![The character panel, collapsed](images/character-panel-closed.png)
 
-Capacity is STR × 15 lb (more for large creatures: see [[Settings and Backups]]). The bar changes colour as you get encumbered, and a warning shows under it.
+Capacity is STR × 15 lb, times **Carry** (beside STR and DEX): ×½ for Tiny creatures, ×1 for Small or Medium, ×2 for Large creatures or Powerful Build, ×4 Huge, ×8 Gargantuan. It's per character, and hidden when the campaign's encumbrance is off. The bar changes colour as you get encumbered, and a warning shows under it.
 
 ## List or tiles
 

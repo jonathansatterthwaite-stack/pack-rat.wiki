@@ -3,7 +3,7 @@ The **GM** runs the game: shops, [[controls and values|GM Controls]], [[treasure
 
 ## Preparing, without a party
 
-Set **Settings → Role on this device** to **GM**. The **GM** tab appears, and you can prepare each campaign before the session:
+Set **Settings → This device → Role on this device** to **GM**. The **GM** tab appears, and you can prepare each campaign before the session:
 
 - **Shops**: stock them in the Shops tab ([[Shops]]).
 - **Controls**: panels of sliders, switches and maps, and the values they set, ready for the session (see [[GM Controls]]).
@@ -11,7 +11,7 @@ Set **Settings → Role on this device** to **GM**. The **GM** tab appears, and 
 
 ![Preparing as GM: the Controls tab with a panel](images/gm-prep.png)
 
-Preparing is done in **Edit** mode (Settings → Mode); **Play** puts the editing away for the session, while shops, treasure and panels still work. A simpler game? Switch off **Rules, values and controls** in Settings → Rules.
+Preparing is done in **Edit** mode (Settings → This device → Mode); **Play** puts the editing away for the session, while shops, treasure and panels still work. A simpler game? Switch off **Rules, values and controls** on the campaign's card in Settings → Campaigns.
 
 All of it belongs to the campaign you're in. When you load the campaign into a party, it comes along. The Inventory tab only shows while the GM plays a character in the campaign.
 

@@ -17,6 +17,11 @@ In a party the GM chooses the campaign, so it can't be switched there (see [Camp
 
 Each campaign shows its game system, its characters, the rule packages it uses, its shops and GM panels, and when it was last played. A campaign whose system you haven't got (one imported from someone else) says so.
 
+The campaign you're playing opens up across the page, with two more parts beside its details (under them on a phone):
+
+- **Characters**: **New character**, and each character's rename, export, duplicate and delete. Tap one to play it.
+- **Rules**: **Rules, values and controls** (for the GM: switch them off for a simpler game; see [[Settings and Backups]]), the **Game system**, and the settings the system uses (D&D 5e: encumbrance, and whether coins have weight).
+
 **Playing as**, inset in each card, is the character that campaign plays. On the campaign you're playing it switches character (in a party, among your characters there); on another, it sets who that campaign opens with.
 
 - **Play this campaign** switches to it.

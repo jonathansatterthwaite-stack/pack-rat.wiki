@@ -14,7 +14,9 @@
 | **GM panels** | Each campaign's control panels (see [[GM Controls]]). | Delete. |
 | **Pictures** | Pictures in documents, item images, set pieces and control backgrounds. | **Clear unused pictures**. |
 
-Characters playing in a party can't be moved to another campaign while they're in it.
+Characters playing in a party can't be moved to another campaign while they're in it. New campaigns are made in [[Campaigns]].
+
+The **Data** card at the end says where everything is saved (this browser, or the app's data on the PC or phone), and has **Erase everything on this device…** on its own: every campaign, character, rule package and drawing. Export everything first: it can't be undone.
 
 ## Importing
 
