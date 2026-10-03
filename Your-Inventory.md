@@ -71,7 +71,7 @@ While searching or filtering, everything matching is shown in one list, each tag
 
 - Let go **in the middle**, or **outside**, to cancel. (A tap still opens the details.)
 - **+** is always straight above and **−** straight below, for things that stack (or when you have more than one).
-- Around the sides: **Details**, **Write** or **Read**, **Equip** or **Unequip**, your states (**Attuned: turn on / off**), **Edit** (in Edit mode), **Move to…**, **Sell**, **Trade** (in a party) and **Remove**. Only what applies shows. At the edge of the screen they move to the side away from it, always a button's width apart; near the top or bottom, the ring moves to keep **+** and **−** on screen.
+- Around the sides: **Details**, **Use** (for an [interactive drawing](Drawn-Icons#making-it-interactive)), **Write** or **Read**, **Equip** or **Unequip**, your states (**Attuned: turn on / off**), **Edit** (in Edit mode), **Move to…**, **Sell**, **Trade** (in a party) and **Remove**. Only what applies shows. At the edge of the screen they move to the side away from it, always a button's width apart; near the top or bottom, the ring moves to keep **+** and **−** on screen.
 - **Move to…** lists where it can go: on person, into a container, or strapped to one.
 - **Remove** asks first (Undo still works after). A container's contents stay where it was.
 - With a mouse, **right-click** opens it to click (the middle closes it); the keyboard's menu key works too (arrows go round it, Escape closes it).
@@ -87,6 +87,8 @@ Tap an item to open its details. Its icon (or picture) shows large and faint beh
 The switch beside the close button hides the details and shows the icon at full strength. It's handy for [[live icons|Drawn Icons]], which keep updating while the details are open: a waterskin's level, a clock, a GM's curse.
 
 <img src="images/item-details-focus.png" alt="Just the icon: a waterskin three-quarters full" width="400">
+
+If its drawing is **interactive**, the picture can be used there: tap, drag or flip it (an abacus to count on, an hourglass, a lantern to light). **Use** in its item menu opens it straight there. See [Making it interactive](Drawn-Icons#making-it-interactive).
 
 - **Display name**: your own name for this copy (e.g. *Dawnbringer* for a longsword). It's shown everywhere instead of the item's name, including to other players.
 - **Location**: move it into or out of a container (see [[Containers]]).

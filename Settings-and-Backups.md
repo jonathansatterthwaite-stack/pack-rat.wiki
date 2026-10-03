@@ -22,6 +22,10 @@ In the same card, **Rename** sets what this device is called in parties (the hos
 
 How smoothly moving icons animate on this device: clocks, and icons following a value as it changes (see [[Drawn Icons]]). **Smooth**, **Balanced** (to start with), **Low** or **Off** (they show still). Only icons on screen animate, and Pack Rat slows them down by itself when the device is busy (many moving icons at once), then speeds them up again: they get choppier, never slower, and the rest of the app stays quick.
 
+## Sounds
+
+**On**, **Quiet** or **Off**: the sounds [interactive drawings](Drawn-Icons#making-it-interactive) make when you touch them (a drum, a die's rattle). They play only on the device that's touched.
+
 ## Party
 
 In the Windows and Android apps, **Host a party** and **Join someone else's party**; in a party, the address others join at, and **Stop hosting** or **Leave party**. In a browser, how to host one. See [[Party Play]].

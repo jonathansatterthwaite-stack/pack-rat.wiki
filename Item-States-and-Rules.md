@@ -93,6 +93,7 @@ The GM can switch rules off for a whole campaign (Settings → Campaigns, on the
 | **A cursed ring disguised as a magic one** | *When Attuned turns on: turn Cursed on.* Its Cursed layer locks Attuned: you can't end the attunement, only the GM can (by switching Cursed off). |
 | **A wand that crumbles** | *When Charges reaches 0: turn Cursed on, say "The wand crumbles to dust."* |
 | **A blade that heats up** | *Every second while it's equipped: add 1 to heat.* And *when heat reaches 5: turn Cursed on*, with a Cursed layer named *Ember blade (white-hot)*. Its drawn icon can glow with `local_heat`. |
+| **A lantern that burns its oil** | Its [interactive drawing](Drawn-Icons#making-it-interactive) sets `local_lit` with a tap. *When lit becomes 1: change oil at −1 an hour, until 0.* *When lit is 1 and oil reaches 0: set lit to 0, say "The lantern goes out."* A drawing can also switch a state itself (Pack Rat's **Switch a state** action). |
 | **A charm the GM's dial curses** | *When Global doom reaches 3: turn Cursed on.* The GM turns `doom` up on a panel, and every such charm curses at once. |
 
 D&D 5e's **Cursed Item** example template is set up like the ring: Catalog → Templates → **Add to my templates**.

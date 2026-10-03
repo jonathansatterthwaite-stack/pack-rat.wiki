@@ -12,7 +12,7 @@ Press **Trade** on a player's card in the Party tab, or **Trade** in an item's d
 3. Add coins to either side.
 4. Add a note if you like, and **Send offer**.
 
-Giving a container gives what's in it and strapped to it too (its contents are ticked with it). A deck of cards goes with its cards.
+Giving a container gives what's in it and strapped to it too (its contents are ticked with it). A deck of cards goes with its cards. An item's own **Local values** go with it (a lantern's oil, an abacus's count).
 
 ## Answering an offer
 

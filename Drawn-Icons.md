@@ -1,5 +1,5 @@
 
-Draw your own icons from shapes, and make them **live**: a waterskin that shows how much water is left, a clock that tells the time, a blade that glows as the GM raises its curse.
+Draw your own icons from shapes, and make them **live**: a waterskin that shows how much water is left, a clock that tells the time, a blade that glows as the GM raises its curse. Make them **interactive** too: an abacus you count on, an hourglass you flip, a lantern you light.
 
 The icon editor is [svg-lay-tool](https://github.com/jonathansatterthwaite-stack/Svg-lay-tool).
 
@@ -55,6 +55,53 @@ Variables named `global_…` and `local_…` follow values the GM sets: **+ Glob
 
 Older drawings' `gm_` names still work.
 
+## Making it interactive
+
+Any layer can be a **hotspot**: touching it does something. Select the layer, open the **Variables** tab, and under **Interact** pick a gesture and what it does. Changing a variable changes the drawing through its bindings, so a tap on a lantern can set `local_lit` to 1 and its flame (bound to show when `local_lit` is 1) appears.
+
+![The Interact section: tapping the lantern switches local_lit and plays a click](images/icon-editor-interact.png)
+
+- **Only a hotspot** makes a layer that isn't drawn: an invisible area to touch, bigger than the thing it's for (a whole abacus rod, not just its thin line). It shows hatched while editing.
+- **Preview** (top bar) makes hotspots work in the editor, to try them. Values changed there reset when Preview ends.
+
+**Gestures**
+
+| Gesture | |
+|---|---|
+| **Tap**, **Double tap** | A quick touch, or two. |
+| **Long press** | Touch and hold still for a moment. |
+| **Drag** | Slide along it (across, up and down, or either way): pairs with the **Drag value** action. |
+| **Swipe** | A quick flick: any way, or only up, down, left or right. |
+| **Dial** | Turn a finger round the hotspot's middle, like a knob. **Turns** sets how far it goes for the whole range. |
+| **Hold** | Actions as the finger goes down, and others as it lets go (a button you hold in). |
+
+**Actions** (a gesture can have several, done in order)
+
+| Action | |
+|---|---|
+| **Set** | A variable becomes a value or a formula, e.g. `1 - local_lit` to switch it. |
+| **Add** | Adds to a variable, with a lowest and highest, and **wrap** to go round (a dial's 0 after its 9). |
+| **Mark the time** | Stores now in a variable. `since(t)` then gives the seconds since it: for an hourglass's sand, or a drum skin that wobbles for a moment. |
+| **Drag value** | With a Drag or Dial: the variable follows the finger from one value to another, in steps. |
+| **Random** | A random value: 1 to 6 in steps of 1 is a die. |
+| **Sound** | Plays a built-in sound (drum, bell, click, chime, pour, tick, whoosh, dice) or one of the drawing's own, at a volume. **Sounds of its own** keeps up to four short sound files in the drawing (a second or two each), so they go wherever it goes. |
+| **Vibrate** | A short buzz, on phones that can. |
+| **Pack Rat's own** | **Switch a state** (one of the item's states, on when a formula isn't 0), **Use one**, **Add one**, **Use charges**, **Draw a piece** (from a set, like Draw a card) and **Show its details**. Each is done as if you'd done it by hand, with the same limits and locks. |
+
+`bounce(t)` and `spring(t)` join `ease(t)` for animations that settle.
+
+**Where to use it.** In your inventory, open an item with an interactive drawing and switch to its picture (the switch in the header), or press and hold it and choose **Use** in its [[item menu|Your Inventory]]. Then touch, drag or click the picture.
+
+![An abacus in use: the rows count 3, 1 and 4](images/item-in-use.png)
+
+Variables named `local_…` are the item's own **Local values**: they're kept, synced in a party, seen by the GM, read by its rules, and go with the item when it's traded. Others last while the details are open (a drum's wobble). Sounds play on the device that's touched; turn them down on **This device → Sounds** (see [[Settings and Backups]]).
+
+**Starters.** Catalog → Drawings has six ready to use or change: an **Abacus**, an **Hourglass** (a minute of sand), a **Lantern**, a **Drum**, a **Die** and a **Card deck** (tap to draw a card). **Add to my drawings** copies one, to give to an item with **Choose…** next to its icon; the editor's **Start from…** lists them too.
+
+![The starters in Catalog → Drawings](images/catalog-starters.png)
+
+A worked example: **a lantern that burns its oil.** Give a lantern item the Lantern starter: a tap lights it (`local_lit` to 1) and puts it out. Then give the item two rules (see [[Item States and Rules]]): *when lit becomes 1: change oil at −1 an hour, until 0*; and *when lit is 1 and oil reaches 0: set lit to 0, say "The lantern goes out."* Light it, and it burns down by itself, and goes out when it's empty.
+
 ## The drawings library
 
 **Catalog → Drawings** keeps every drawing, shared by all your campaigns.
@@ -62,6 +109,7 @@ Older drawings' `gm_` names still work.
 - Give one to any item with **Choose…** next to its icon (your drawings come first).
 - **Edit** a drawing and the items using it update too. Editing one that other items share, from an item, asks whether to change it everywhere or just there.
 - **Use as template** starts a new drawing from a copy.
+- **Starters** (below your own) are interactive drawings to start from: see [Making it interactive](Drawn-Icons#making-it-interactive).
 - **Rename** or **Delete** (items keep their icon).
 
 Items carry their own copy of their drawing, so they keep it when traded, sold or exported.
