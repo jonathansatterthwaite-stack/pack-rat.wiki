@@ -29,5 +29,6 @@
 - [[Files]]
 - [[Writing a Game System]]
 - [[Troubleshooting]]
+- [[Developing Pack Rat]]
 
 [Download Pack Rat](https://github.com/jonathansatterthwaite-stack/pack-rat/releases/latest)

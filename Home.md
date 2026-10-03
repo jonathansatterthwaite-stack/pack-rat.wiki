@@ -45,5 +45,6 @@ See [[Getting Started]] for installing and your first character.
 - [[Files]]: everything you've made, and game systems: export, copy, move, delete, import.
 - [[Writing a Game System]]: for other games: templates, states, money, panels.
 - [[Troubleshooting]]: install warnings, joining problems, where your data is.
+- [[Developing Pack Rat]]: running it from source, building the apps, where things are.
 
 Pack Rat includes material from the System Reference Document 5.1 by Wizards of the Coast LLC (CC BY 4.0). It's an unofficial fan tool.

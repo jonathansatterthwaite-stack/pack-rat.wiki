@@ -14,7 +14,7 @@
 - Make sure you're on the same Wi-Fi as the host (not mobile data, not a guest network that keeps devices apart).
 - On a Windows host, allow Pack Rat through the firewall on **private** networks. If you chose *No* earlier, allow it in Windows Security → Firewall → *Allow an app through firewall*.
 
-**"Pack Rat is open there, but it isn't hosting a party."** The host needs to press **Start hosting** (Settings).
+**"Pack Rat is open there, but it isn't hosting a party."** The host needs to press **Start hosting** (Settings → This device → Party).
 
 **I'm on the join screen but can't pick my character.** It may be open on another device. Close it there, or take it over from here once it's closed.
 
@@ -26,7 +26,7 @@
 
 **The web app is empty but I had characters.** Each browser, and each web address, keeps its own data. If the Windows or Android app is running on this device, Pack Rat offers to open it. Otherwise, import a backup.
 
-**Moving to a new device.** On the old one, **Settings → Export all** (or export one character). On the new one, **Settings → Import**.
+**Moving to a new device.** On the old one, **Settings → Files → Export everything** (or export one character). On the new one, **Settings → Files → Import a file**.
 
 **Where are my files?** See [[Settings and Backups]].
 

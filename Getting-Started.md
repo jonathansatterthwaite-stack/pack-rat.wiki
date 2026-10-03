@@ -31,7 +31,7 @@ Pack Rat starts with a campaign called *My campaign* and a blank character calle
 | **Shops** | Shops to buy from and sell to. See [[Shops]]. |
 | **GM** | Only for GMs: controls and values, the players at a glance, treasure. See [[Running the Game]]. |
 | **Party** | Only in a party: the other players, trades, and for the host the devices. See [[Party Play]]. |
-| **Settings** | **Settings** (role, characters, rules, backups, this guide), **Campaigns** and **Files**. See [[Settings and Backups]], [[Campaigns]] and [[Files]]. |
+| **Settings** | **This device** (mode, role, animations, the party, this guide), **Campaigns** (each one's characters and rules) and **Files** (everything you've made, and backups). See [[Settings and Backups]], [[Campaigns]] and [[Files]]. |
 
 On a phone the tabs are along the bottom.
 

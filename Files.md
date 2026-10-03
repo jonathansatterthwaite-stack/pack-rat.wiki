@@ -22,7 +22,7 @@ The **Data** card at the end says where everything is saved (this browser, or th
 
 **Import a file** takes any Pack Rat file and works out what it is:
 
-- a whole backup (**Export everything**, or **Export all** in Settings) restores everything, with Undo;
+- a whole backup (**Export everything**) restores everything, with Undo;
 - a campaign, a character, a rule package or a drawing is added to what you have;
 - a game system is added (or updated, if you have it already); choose it for a campaign in the campaign's **Edit**;
 - a backup from before campaigns becomes a campaign of its own, named after the file.
