@@ -69,12 +69,12 @@ While searching or filtering, everything matching is shown in one list, each tag
 
 ![The item menu on a tile](images/item-menu.png)
 
-- Let go **in the middle**: its details (as a tap). Let go **outside**: nothing.
+- Let go **in the middle**, or **outside**, to cancel. (A tap still opens the details.)
 - **+** is always straight above and **−** straight below, for things that stack (or when you have more than one).
-- Around the sides: **Write** or **Read**, **Equip** or **Unequip**, your states (**Attuned: turn on / off**), **Edit** (in Edit mode), **Move to…**, **Sell**, **Trade** (in a party) and **Remove**. Only what applies shows. At the edge of the screen they move to the side away from it.
+- Around the sides: **Details**, **Write** or **Read**, **Equip** or **Unequip**, your states (**Attuned: turn on / off**), **Edit** (in Edit mode), **Move to…**, **Sell**, **Trade** (in a party) and **Remove**. Only what applies shows. At the edge of the screen they move to the side away from it, always a button's width apart; near the top or bottom, the ring moves to keep **+** and **−** on screen.
 - **Move to…** lists where it can go: on person, into a container, or strapped to one.
 - **Remove** asks first (Undo still works after). A container's contents stay where it was.
-- With a mouse, **right-click** opens it to click; the keyboard's menu key works too (arrows go round it, Escape closes it).
+- With a mouse, **right-click** opens it to click (the middle closes it); the keyboard's menu key works too (arrows go round it, Escape closes it).
 
 Other lists have the menu too, with their own options: **Add to inventory** in the catalog, for instance.
 
