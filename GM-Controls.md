@@ -4,6 +4,8 @@ The GM tab's **Controls** is where a GM runs the game's moving parts. It has thr
 - **Values**: every value, and what it's set to.
 - **Connections**: what reacts to what: items' rules and layers, the values they read, and what changes them.
 
+For a simpler game, switch it all off for the campaign: Settings → Rules → **Rules, values and controls**.
+
 ## Values: Global and Local
 
 A **value** is a number the GM sets, which other things follow: players' [[drawn icons|Drawn Icons]], [[shops|Shops]] (when they open, their prices), and the panels' readouts.
@@ -34,9 +36,9 @@ The **clock** button beside a value starts it changing by itself: so much **a se
 
 ## Panels
 
-A **panel** is a grid you fill with controls, arranged as suits you. Each control sets a value. While you drag a slider, a range slider, a polygon's handle or a board's pin, your own icons follow it at once; players' follow a few times a second, and again when you let go.
+A **panel** is a grid you fill with controls, arranged as suits you. Each control sets a value. While you drag a slider's handles, a polygon's handle or a board's pin, your own icons follow it at once; players' follow a few times a second, and again when you let go.
 
-![A panel: page tabs, sliders, switches, buttons, a dropdown, a polygon and a range slider](images/gm-panel.png)
+![A panel: tabs, sliders, switches, buttons, a dropdown, a polygon and a two-handled slider](images/gm-panel.png)
 
 **New panel** makes one: give it a name and a grid size (6 columns by 4 rows to start; the cells are always square). It opens in **Arrange** mode.
 
@@ -46,18 +48,17 @@ A **panel** is a grid you fill with controls, arranged as suits you. Each contro
 
 - **+** on an empty cell adds a control there.
 - Drag a control to move it, or drag its corner to resize it. With a control selected, the arrow keys move it and **Shift**+arrows resize it.
-- The **pencil** edits a control, or removes it.
+- The **pencil** (over each control's corner) edits a control, or removes it.
 - A control dropped onto another turns red and goes back.
 - **Done** finishes arranging.
 
 ### Kinds of control
 
-Every control has a label and a colour. Each one that sets a value says which value, and **for** whom: **Everyone** (a Global value), a character (their Local value) or one item.
+Every control has a label and a colour (its edge, a tint of its background, and its highlights). Its **Kind** is a dropdown. Each one that sets a value says which value, and **for** whom: **Everyone** (a Global value), a character (their Local value) or one item.
 
 | Control | What it does |
 |---|---|
-| **Slider** | Slide between two numbers, with a step. Taller than it's wide, it stands upright. |
-| **Range slider** | Two handles on one track, setting two values: a lower and an upper (a temperature range). |
+| **Slider** | Slide between two numbers, with a step. Taller than it's wide, it stands upright. **Handles**: *One* sets a value; *Two* sets a lower and an upper value on one track (a temperature range). |
 | **Switch** | On or off: two numbers (1 and 0 unless you change them). |
 | **Button** | Sets a value to an amount, or adds one (a negative takes away): "Doom +1". |
 | **Dropdown** | A list of choices, each with a label and a number. |
@@ -65,6 +66,7 @@ Every control has a label and a colour. Each one that sets a value says which va
 | **Board** | A picture (a map, a dial) or a blank square with **pins** to drag. Each pin sets two values, from where it is across and down. |
 | **Icon** | Any item icon, as a picture. |
 | **Text** | Words, and the value it shows (a doom clock's count). |
+| **Tabs** | Splits the panel into tabs, with levels (see below). |
 
 **Sliders and switches** have **More is towards** (or **On is towards**): right or top, or left or bottom. **Dropdown choices** have a label and a value each; leave the value empty to use the label (if it's a number) or the choice's place.
 
@@ -74,24 +76,22 @@ Every control has a label and a colour. Each one that sets a value says which va
 
 A board fills the space you give it. The corner **expand** button opens it full screen, to zoom (− and +, **Fit**, Ctrl+wheel, or pinch) and scroll. Pins still drag while zoomed, and the list below shows their values.
 
-![A board on its own page: a sea chart with two ships](images/gm-panel-sea.png)
+![A board on its own tab: a sea chart with two ships](images/gm-panel-sea.png)
 
 In a board's **Edit board…**: a picture or a blank square, then **Add pin** for each. For each pin choose a label and colour, the value it sets **across** and **down** (leave one empty to slide along a line), what the edges are worth (0 to 100, say; a range can run backwards), and who it sets the values for.
 
 **An example:** a player's compass icon has a needle whose rotation is bound to `deg(atan2(global_ship_x - 50, 50 - global_ship_y))`. Drag the ship on the sea chart and every compass turns towards it.
 
-### Pages and sections
+### Tabs
 
-A big panel can have **tabs**. In Arrange:
+A big panel can be split up with a **Tabs** control, placed, moved and resized like any other. It has **Levels** (1 to 4): each level is a row of tabs, showing the tabs under the one chosen in the row before (*Weather › Wind*; *Sea › Chart › North*). Each tab has a name and, if you like, an icon; the editor shows them as a tree, to add a tab under one, reorder or remove.
 
-- **+ Page tabs** adds tabs that choose the page (text, like *Weather* and *Sea*). They sit along the top, or the bottom.
-- **+ Section tabs** adds tabs that choose a section of the page (icons, with the section's name when you point at them). They sit down a side.
+- **Style**: *As its shape* (rows if it's wider than tall, columns if taller), *Horizontal* (rows) or *Vertical* (columns).
+- **Turn the labels in columns**: the labels read upwards on the panel's left side, downwards on its right, the first level outermost. Choosing Vertical ticks it; untick it for upright labels.
 
-Tab bars sit on the grid like controls: move them with the handle in their corner, and resize them. A bar wider than it's tall lays its tabs across, else down; cells it doesn't use are free for controls.
+Every control has **Shows on**: a tab at any level (it shows while that tab is chosen, or any tab under it), or always: a doom clock that's always there. Controls under different tabs can use the same cells, and a Tabs control can itself show on another's tab. Arranging works on the tabs showing; the tabs still work while arranging.
 
-Each control shows on a **page** and a **section** (in its editor), or on every page or every section: a doom clock that's always there. Controls on different pages can use the same cells. Arranging works on the page and section showing; the tabs still work while arranging.
-
-A tab bar's pencil renames its tabs, sets a section's icon, reorders, adds and removes them. Removing a tab asks what happens to its controls: remove them, show them on every page (or section), or move them to another tab.
+Removing a tab moves its controls to the tab above it; removing a Tabs control shows its controls on every tab. Panels made with the old page and section tabs become Tabs controls by themselves.
 
 Panels belong to the campaign, on the GM's device (and in its backups), ready for the next session.
 

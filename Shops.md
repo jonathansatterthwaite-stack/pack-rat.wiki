@@ -38,6 +38,8 @@ If a shop buys from players, it has a **Sell items to…** button. It lists what
 
 ### Shops that follow values
 
+(Only while the campaign's **Rules, values and controls** is on: see [[Settings and Backups]].)
+
 A shop can follow [[Global values|GM Controls]], so a panel's switch or slider runs it:
 
 - **Open: Open while a Global value says so**, with a value, a comparison (is, isn't, is under, is at most, is over, is at least) and a number: open while `market` is 1, say, with a **Market day** switch on a panel. A value that hasn't been set counts as 0.

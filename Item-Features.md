@@ -17,7 +17,7 @@ Items start with the features their template gives them (see [[Catalog and Custo
 | **Picture** | Just an image, viewed full screen with zoom. | The pictures. (An item has Writing or Picture, not both.) |
 | **Charges** | Has charges that get used up and recharge. | Maximum charges, and how it recharges (e.g. *1d6+1 at dawn*). |
 | **Equippable** | Can be equipped (or worn): the sword or shield button on its row. | None. |
-| **Stacks** | Identical copies share one row with a count (5 rations), rather than a row each. | None. |
+| **Stacks** | Identical copies share one row with a count (5 rations), rather than a row each. | **Counts up and down in Play mode**: players in Play mode can use − and + on it (ammunition, rations, potions…). |
 | **Bundle** | Sold in bundles, like 20 arrows: cost and weight are per bundle. | Bundle size. |
 | **Attunement** (D&D 5e) | Needs attunement to use: it can be **Attuned** (see [[Item States and Rules]]). | None. |
 | **Armor bonus** (D&D 5e) | Adds to your Armor Class while worn. | The bonus. |

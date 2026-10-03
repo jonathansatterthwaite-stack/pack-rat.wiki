@@ -17,9 +17,11 @@ Under it, **Rename** sets what this device is called in parties (the host sees d
 
 How smoothly moving icons animate on this device: clocks, and icons following a value as it changes (see [[Drawn Icons]]). **Smooth**, **Balanced** (to start with), **Low** or **Off** (they show still). Only icons on screen animate, and Pack Rat slows them down by itself when the device is busy (many moving icons at once), then speeds them up again: they get choppier, never slower, and the rest of the app stays quick.
 
-## Player mode
+## Mode: Play or Edit
 
-For players whose gear comes from the GM, shops and trades. It hides the **Catalog** and **Custom** tabs and item editing. Players can still rename their copies (**Display name**) and write in paper and books. It's set per device.
+**Play** is for the table: your gear comes from the GM, shops, trades and treasure. It puts away the **Catalog**, making and editing items, and a GM's shop, panel and table editing (shops still open and close, treasure is still given, panels still work). Only things that count in play go up and down (see [[Your Inventory]]). You can still rename your copies (**Display name**) and write in paper and books.
+
+**Edit** lets you make and change everything. It's set per device. (This replaces Player mode: a device that had it on starts in Play.)
 
 ## Characters
 
@@ -29,6 +31,7 @@ The current campaign's characters: make, rename, export, duplicate and delete th
 
 Rules are per campaign (also in **Campaigns → Edit**).
 
+- **Rules, values and controls** (GM only): items' rules, Global and Local values, the GM's panels and Connections, and shops that follow values. Off, they're put away for everyone in the campaign, for a simpler game, and rules don't run (nor catch up when it's switched back on). Item states, layers and limits stay. In a party the host passes it on to everyone.
 - **Game system**: the campaign's (tap to change it in the campaign's Edit).
 - **Encumbrance** (D&D 5e): *Standard* (you can carry STR × 15 lb), *Variant* (slower at STR × 5 and heavily encumbered at STR × 10), or *Off*.
 - **Carry multiplier** (D&D 5e): ×½ for Tiny creatures up to ×8 for Gargantuan ones; ×2 for Large creatures or Powerful Build. It's per character.

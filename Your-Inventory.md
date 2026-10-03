@@ -25,21 +25,39 @@ Capacity is STR × 15 lb (more for large creatures: see [[Settings and Backups]]
 
 ## List or tiles
 
-The two buttons at the end of the toolbar switch between a **list** and **tiles**.
+Every list has a search box and a **View** button. View opens a panel over the list: **Filter**, **Sort by**, **Layout** (list or tiles), **Show on rows** or **Show on tiles**, and **Search tips**. The button has a dot while a filter is on, and the filter in use shows as a chip under the search (its **✕** takes it off).
 
 ![Tile view](images/inventory-tiles.png)
 
 <img src="images/phone-tiles.png" alt="Tiles on a phone" width="320">
 
-On tiles, the small labels show an item's worth (top left) and weight (top right), and along the bottom how many are in a stack or how full a container is. Turn the worth and weight labels off with the coin and weight buttons next to the layout switch. Each list remembers its own view.
+On tiles, the small labels show an item's worth (top left) and weight (top right), and along the bottom how many are in a stack or how full a container is.
+
+**Show on rows / Show on tiles** turns each part on or off: **Picture**, **Name**, **Type colour** (icons and tiles in their type's colour, else grey), **Details** ("Simple melee · 1d6 piercing", a container's load, notes), **Tags** (equipped, attuned and other states, charges, where it is), **Worth**, **Weight**, **Quantity** (the − / + on rows; the count or fullness on tiles), **Buttons** (equip, write in…) and **Card** (the border, background and fill: off, a tile is just its picture and words). Rows and tiles keep their own choices, and each list remembers its own; **Back to how they were** resets them.
 
 ## Finding things
 
-![Search, sort and filters](images/filters.png)
+<img src="images/filters.png" alt="The View menu: filter, sort, layout, what rows show" width="440">
 
 - **Search** by name, category, notes, or your own name for an item.
 - **Sort** by equipped first, name, type, heaviest, most valuable, quantity or recently added; the arrow reverses it.
 - **Filter** with the chips: *Equipped*, or a group like *Weapons* or *Gear & Tools*. Picking a group shows a second row to narrow it down (e.g. just Tools).
+
+### Search keys
+
+The search understands a few keys, each a letter and a colon:
+
+| Key | Finds | Examples |
+|---|---|---|
+| `t:` | a type: its group, template or category | `t:armor`, `t:"gear & tools"` |
+| `c:` | things inside a container | `c:backpack` |
+| `s:` | a state | `s:equipped`, `s:attuned`, `s:custom`, `s:container` (holds things) |
+
+The whole words work too (`type:`, `container:`, `state:`). Put a phrase in quotes, and start with `-` to leave something out (`-t:weapons`). Search tips in the View menu list them; tap one to add it.
+
+**Suggestions** drop down as you type: the keys (in an empty search), a key's values once it's typed (`t:` lists the types in that list, with how many), or keys and values a word is part of (`arm` → `t:armor`). Use the arrows and Enter (or Tab), or tap one; Escape closes them.
+
+![Suggestions for t:](images/search-suggest.png)
 
 While searching or filtering, everything matching is shown in one list, each tagged with where it is ("in Backpack").
 
@@ -69,6 +87,8 @@ Along the bottom: **Remove**, **Sell** (at a price you choose), **Edit** (change
 ## Stacks
 
 Identical items stack: 5 rations are one row with a quantity of 5. Use **+** and **−** on the row, or type the number.
+
+In **Play** mode (see [[Settings and Backups]]) only things that count in play go up and down: ammunition, potions and supplies, poisons (D&D 5e), provisions and lights (Slot Delve). Any stacking item can be made to count (Edit → **Stacks** → *Counts up and down in Play mode*).
 
 **Split stack** (in the details) divides a stack in two. Choose how many go into the new stack with the slider, and where it goes.
 
