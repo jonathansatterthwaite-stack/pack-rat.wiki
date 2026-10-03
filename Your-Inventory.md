@@ -33,7 +33,7 @@ Every list has a search box and a **View** button. View opens a panel over the l
 
 On tiles, the small labels show an item's worth (top left) and weight (top right), and along the bottom how many are in a stack or how full a container is.
 
-**Show on rows / Show on tiles** turns each part on or off: **Picture**, **Name**, **Type colour** (icons and tiles in their type's colour, else grey), **Details** ("Simple melee · 1d6 piercing", a container's load, notes), **Tags** (equipped, attuned and other states, charges, where it is), **Worth**, **Weight**, **Quantity** (the − / + on rows; the count or fullness on tiles), **Buttons** (equip, write in…) and **Card** (the border, background and fill: off, a tile is just its picture and words). Rows and tiles keep their own choices, and each list remembers its own; **Back to how they were** resets them.
+**Show on rows / Show on tiles** turns each part on or off: **Picture**, **Name**, **Type colour** (icons and tiles in their type's colour, else grey), **Details** ("Simple melee · 1d6 piercing", a container's load, notes), **Tags** (equipped, attuned and other states, charges, where it is), **Worth**, **Weight**, **Quantity** (the − / + on rows; the count or fullness on tiles), **Buttons** (equip, write in…: rows only; on tiles they're in the item menu) and **Card** (the border, background and fill: off, a tile is just its picture and words). Rows and tiles keep their own choices, and each list remembers its own; **Back to how they were** resets them.
 
 ## Finding things
 
@@ -63,6 +63,21 @@ While searching or filtering, everything matching is shown in one list, each tag
 
 **Every list of items works this way**, with the same search, sort, list or tiles and filters: the inventory, the [[catalog|Catalog and Custom Items]], My items, a shop's **Add items**, [[trades|Trading]], the GM's [[hoards|Treasure]] and their view of each player. Each list remembers its own search, filters and sort.
 
+## The item menu
+
+**Press and hold** an item's tile or row (a moment is enough) and a ring of what you can do with it opens around it. Slide to an option and **let go** to choose it; the middle names the one under your finger.
+
+![The item menu on a tile](images/item-menu.png)
+
+- Let go **in the middle**: its details (as a tap). Let go **outside**: nothing.
+- **+** is always straight above and **−** straight below, for things that stack (or when you have more than one).
+- Around the sides: **Write** or **Read**, **Equip** or **Unequip**, your states (**Attuned: turn on / off**), **Edit** (in Edit mode), **Move to…**, **Sell**, **Trade** (in a party) and **Remove**. Only what applies shows. At the edge of the screen they move to the side away from it.
+- **Move to…** lists where it can go: on person, into a container, or strapped to one.
+- **Remove** asks first (Undo still works after). A container's contents stay where it was.
+- With a mouse, **right-click** opens it to click; the keyboard's menu key works too (arrows go round it, Escape closes it).
+
+Other lists have the menu too, with their own options: **Add to inventory** in the catalog, for instance.
+
 ## An item's details
 
 Tap an item to open its details. Its icon (or picture) shows large and faint behind them, like a watermark.
@@ -82,7 +97,7 @@ The switch beside the close button hides the details and shows the icon at full 
 - **Notes**: engravings, who gave it to you…
 - **Change icon**: pick a different icon or a drawing for this copy (see [[Drawn Icons]]).
 
-Along the bottom: **Remove**, **Sell** (at a price you choose), **Edit** (change this copy only), **Save as custom** (make it a reusable custom item) and, in a party, **Trade**.
+Along the bottom: **Remove** (it asks first), **Sell** (at a price you choose), **Edit** (change this copy only), **Save as custom** (make it a reusable custom item) and, in a party, **Trade**.
 
 ## Stacks
 

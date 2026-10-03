@@ -6,7 +6,7 @@ Backpacks, chests, pouches, quivers, map cases, waterskins… Anything that hold
 ## Putting things in containers
 
 - **On a PC**: drag an item onto a container's section.
-- **On a phone** (or anywhere): open the item and change **Location**.
+- **On a phone** (or anywhere): press and hold the item and choose **Move to…** (see [[the item menu|Your Inventory#the-item-menu]]), or open it and change **Location**.
 - When adding from the catalog, choose where it goes with **Put in**.
 
 Every container is listed as an item where it's carried (*On person*, or inside another container), showing what's in it. Below that, each container has its own section with its contents. Containers can go inside containers.

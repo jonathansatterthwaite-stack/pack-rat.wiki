@@ -11,7 +11,7 @@ It has the inventory's tools (see [[Your Inventory]]):
 - **Sort** by catalog order, name, type, heaviest or most valuable.
 - **View** (beside the search) has the filter chips: a group, then a second row to narrow it (Simple or Martial weapons, Light or Heavy armor…). **Custom** shows only your items. The search keys and suggestions work here too (see [[Your Inventory]]).
 - Switch between a list and tiles.
-- **+** adds an item to your inventory straight away; tap an item for its details, then **Add** or **Buy**. Long lists show 150 at a time, with **Show more**.
+- **+** adds an item to your inventory straight away (on tiles: press and hold it and choose **Add to inventory**); tap an item for its details, then **Add** or **Buy**. Long lists show 150 at a time, with **Show more**.
 
 ## Custom items
 
