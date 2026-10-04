@@ -10,11 +10,30 @@ When editing an item, **Draw…** next to its icon opens the editor. **Edit draw
 ![The icon editor](images/icon-editor.png)
 
 - **Shapes** (left): tap one to add it. Polygons, ellipses and arcs, gears, arrows, hearts, shields and more; most have settings like the number of sides.
-- The **strip** beside the canvas lists the layers: tap one to select it.
-- On the canvas, press and hold a shape to move it, and drag its handles to resize or rotate it.
+- **Select** a layer by tapping (or clicking) it on the canvas; tap the same spot again for the one under it (a note at the top names it). The **strip** beside the canvas lists the layers too.
+- **Move** the selected layer by dragging its **✥** handle (in its middle, or beside it when it's small), or press and hold the shape. Drag the square handles to resize it, and the round one to turn it.
+- Moving lines a layer up with the others' edges and middles, and the canvas's, with pink guide lines. **Snap** (top bar) also lines it up with the grid and turns it in steps.
+- For exact work: hold **Ctrl** (⌘ on a Mac) while dragging to go at a quarter of the speed. Values (x and y, width and height) show beside the pointer while you drag.
+- **Zooming**: the top bar's zoom buttons, **Fit**, and **zoom to the selection** (or **F**); the **padlock** locks the view so nothing you do on the canvas moves it.
 - **Layers** (right) orders, hides, locks and groups them.
 - **Modifiers** add outlines, fills, effects (glow, shadow, blur…), rounded corners, warps, and **masks**, which cut or clip the layers below them.
 - **Start from…** copies one of your drawings to start from.
+
+On a phone, the canvas has two pads. The **view pad** (bottom right) moves the view: drag its disc, zoom with its slider, Fit, 1:1, or zoom to the selection; a finger on the canvas doesn't move the view, so you can't knock it by accident (two fingers still pinch to zoom). The **nudge pad** (bottom left, while a layer is selected) moves the layer by 1, or 10, at a tap, and its **Fine** slows down drags. While you drag, a magnifier shows what's under your finger.
+
+<img src="images/icon-editor-phone.png" alt="The icon editor on a phone: the nudge pad and the view pad over the canvas" width="320">
+
+### Preferences
+
+The **gear** in the editor's top bar sets how it works for you, kept on this device:
+
+- **Handles**: their size and opacity, the origin markers' opacity, how far around a handle still catches a touch, and the ✥ move handle (always, only on touch, or off).
+- **Canvas & view**: whether a finger on the canvas moves the view or only the pad does, locking the view, and where the view pad goes (or hiding it).
+- **Snapping**: snapping to other shapes, the turning step (5°, 15°, 30° or 45°), and whether Snap starts on.
+- **Precision**: how slow a fine drag is, and the readout, magnifier, nudge pad and tap to select.
+- **Shortcuts**: every keyboard, mouse and touch shortcut.
+
+![The editor's Preferences](images/icon-editor-prefs.png)
 
 Icons are drawn in one colour; Pack Rat colours them like its other icons. **Use this icon** saves it. Every drawing also goes into your **Drawings** library.
 
@@ -38,12 +57,18 @@ The time is always there too: `hours12`, `minutes`, `seconds`, `time` and more, 
 Examples:
 
 - A waterskin's water: a rectangle's **height** bound to `fill * 200`, anchored at the bottom, and clipped by a mask to the inside of the skin.
-- A clock hand: a group's **rotation** bound to `seconds * 6`, anchored at its base.
+- A clock hand: its **rotation** bound to `seconds * 6`, turning about its base.
 - Arrows in a quiver: each arrow's **visible** bound to `qty >= 1`, `qty >= 2` and so on.
 
 ![Live icons in the drawings library: a cursed blade, a clock and a waterskin](images/catalog-drawings.png)
 
 A variable can also be a formula of its own (press **ƒ** on its card), e.g. `angle = seconds * 6`.
+
+**The point it turns about.** A rotation (or scale) binding's card says where it turns: pick one of the nine dots (corners, edges, middle), type it as a % of the layer, or switch **Given as** to *pixels* to put it anywhere, even outside the layer (a pendulum swinging from above). **Attach to** puts it on another layer's centre instead, and it follows that layer as it moves: a clock hand attached to its centre pin. Drag the marker on the canvas to move it.
+
+**Try it.** Below the bindings, a slider tries a value the layer's animation reads (the drawing's own values, or the clock's seconds, minutes and hours) without changing anything, and the **motion trail** shows faint outlines of where the layer goes across that value's range. Picking another layer, or **Reset**, goes back to the real values.
+
+![A clock hand attached to its pin, with Try it at 15 seconds and its motion trail](images/icon-editor-tryit.png)
 
 Live icons show the item's real values in your inventory, and keep updating in an item's open details (whose header switch shows the icon on its own). The catalog and the library show the drawing's own slider values.
 
