@@ -9,26 +9,26 @@ When editing an item, **Draw…** next to its icon opens the editor. **Edit draw
 
 ![The icon editor](images/icon-editor.png)
 
-- **Shapes** (left): tap one to add it. Polygons, ellipses and arcs, gears, arrows, hearts, shields and more; most have settings like the number of sides.
+- **Shapes** (left): tap one to add it. Polygons, ellipses and arcs, gears, arrows, hearts, shields and more; most have settings like the number of sides. A popup shows it first, with a short guide to the tool tabs: set its **size** and settings (Layer), its look (**Outline only**, **Rounded**, **Glow**, **Shadow**: Modifiers) and a first animation (**Spin**, **Pulse**, **Blink**: Variables), then **Add to the drawing**. Tick **Skip this next time** and shapes go straight in.
 - **Select** a layer by tapping (or clicking) it on the canvas; tap the same spot again for the one under it (a note at the top names it). The **strip** beside the canvas lists the layers too.
 - **Move** the selected layer by dragging its **✥** handle (in its middle, or beside it when it's small), or press and hold the shape. Drag the square handles to resize it, and the round one to turn it.
 - Moving lines a layer up with the others' edges and middles, and the canvas's, with pink guide lines. **Snap** (top bar) also lines it up with the grid and turns it in steps.
 - For exact work: hold **Ctrl** (⌘ on a Mac) while dragging to go at a quarter of the speed. Values (x and y, width and height) show beside the pointer while you drag.
 - **Zooming**: the top bar's zoom buttons, **Fit**, and **zoom to the selection** (or **F**); the **padlock** locks the view so nothing you do on the canvas moves it.
-- **Layers** (right) orders, hides, locks and groups them.
+- **Layers** (right) orders, hides, locks and groups them. Dragging a layer into a group (or out of one) keeps it where it is on the canvas.
 - **Modifiers** add outlines, fills, effects (glow, shadow, blur…), rounded corners, warps, and **masks**, which cut or clip the layers below them.
 - **Start from…** copies one of your drawings to start from.
 
-On a phone, the canvas has two pads. The **view pad** (bottom right) moves the view: drag its disc, zoom with its slider, Fit, 1:1, or zoom to the selection; a finger on the canvas doesn't move the view, so you can't knock it by accident (two fingers still pinch to zoom). The **nudge pad** (bottom left, while a layer is selected) moves the layer by 1, or 10, at a tap, and its **Fine** slows down drags. While you drag, a magnifier shows what's under your finger.
+On a phone, the **view bar** along the bottom of the canvas moves the view: **Fit**, **1:1** and centre on the selection on the left, a **touchpad** button in the middle (press it and drag), the zoom on the right. A finger on the canvas doesn't move the view, so you can't knock it by accident (two fingers still pinch to zoom). The **nudge pad** (while a layer is selected) moves the layer by 1, or 10, at a tap, and its **Fine** slows down drags. While you drag, a magnifier shows what's under your finger. Turned sideways, the tools stand beside the canvas, with the tabs down the right.
 
-<img src="images/icon-editor-phone.png" alt="The icon editor on a phone: the nudge pad and the view pad over the canvas" width="320">
+<img src="images/icon-editor-phone.png" alt="The icon editor on a phone: the nudge pad and the view bar" width="320"> <img src="images/icon-editor-shapepop.png" alt="Adding a shape: its size, look and a first animation" width="320">
 
 ### Preferences
 
 The **gear** in the editor's top bar sets how it works for you, kept on this device:
 
 - **Handles**: their size and opacity, the origin markers' opacity, how far around a handle still catches a touch, the ✥ move handle (always, only on touch, or off), and outlining the selected shape.
-- **Canvas & view**: whether a finger on the canvas moves the view or only the pad does, locking the view, folding the tools away (phone layout), and where the view pad goes (or hiding it).
+- **Canvas & view**: whether a finger on the canvas moves the view or only the view bar does, locking the view, the shape popup, folding the tools away (phone layout), and the view bar (on touch, always, or hidden).
 - **Snapping**: snapping to other shapes, the turning step (5°, 15°, 30° or 45°), and whether Snap starts on.
 - **Precision**: how slow a fine drag is, and the readout, magnifier, nudge pad and tap to select.
 - **Shortcuts**: every keyboard, mouse and touch shortcut.
@@ -37,7 +37,7 @@ The **gear** in the editor's top bar sets how it works for you, kept on this dev
 
 **How it works** in the editor's top bar shows a short guide. The selected layer is outlined in its own shape as well as its box, and on a phone the tool tabs fold away while you move, resize or turn something (tap a tab to bring them back): both can be turned off in Preferences.
 
-Icons are drawn in one colour; Pack Rat colours them like its other icons. **Use this icon** saves it. Every drawing also goes into your **Drawings** library.
+Icons are drawn in **one colour** to start with; Pack Rat colours them like its other icons. The colour button in the editor's top bar switches a drawing to **its own colours**: the colour pickers and gradients come back, and it shows as drawn. In lists, its item's type colour sits behind it (a soft plate or an outline: **Full-colour drawings** in [[Settings and Backups]]), so things still sort by colour. **Use this icon** saves it. Every drawing also goes into your **Drawings** library.
 
 ## Live icons
 
@@ -65,6 +65,10 @@ Examples:
 ![Live icons in the drawings library: a cursed blade, a clock and a waterskin](images/catalog-drawings.png)
 
 A variable can also be a formula of its own (press **ƒ** on its card), e.g. `angle = seconds * 6`.
+
+**On a phone**, the Variables tab opens full height (on a computer, **Open larger** at its top), in pages: **Values**, **Bindings**, **Try it** and **Interact**. Under them a **keypad** writes formulas without the phone's keyboard: tap into a formula, then tap values (the drawing's, the time's, the Pack Rat item's), functions (Math, Logic, Animation), numbers and symbols; ⌫ deletes. **Back to the canvas** closes it.
+
+<img src="images/icon-editor-varpop.png" alt="The Variables popup on a phone, with the keypad showing the item's values" width="320">
 
 **The point it turns about.** A rotation (or scale) binding's card says where it turns: pick one of the nine dots (corners, edges, middle), type it as a % of the layer, or switch **Given as** to *pixels* to put it anywhere, even outside the layer (a pendulum swinging from above). **Attach to** puts it on another layer's centre instead, and it follows that layer as it moves: a clock hand attached to its centre pin. Drag the marker on the canvas to move it.
 
