@@ -80,7 +80,7 @@ Other lists have the menu too, with their own options: **Add to inventory** in t
 
 ## An item's details
 
-Tap an item to open its details. Its icon (or picture) shows large and faint behind them, like a watermark.
+Tap an item to open its details. Its icon (or picture) shows large and faint behind them, like a watermark. On a wide screen they open in a panel on the right instead, beside the list: tap another item to see its details there, **⤢** to open them as a window, **✕** (or Escape) to close the panel (see **Wide screens** in [[Settings and Backups]]).
 
 ![An item's details](images/item-details-blade.png)
 

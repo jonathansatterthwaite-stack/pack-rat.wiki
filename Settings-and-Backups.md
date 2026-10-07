@@ -26,6 +26,12 @@ How smoothly moving icons animate on this device: clocks, and icons following a 
 
 **On**, **Quiet** or **Off**: the sounds [interactive drawings](Drawn-Icons#making-it-interactive) make when you touch them (a drum, a die's rattle). They play only on the device that's touched.
 
+## Wide screens
+
+How Pack Rat uses a screen wider than 1300 pixels. **Use the room** (to start with): the inventory's panels sit beside its list, an item's details open in a panel on the right (see [[Your Inventory]]), the catalog's groups run down the side, and GM panels sit side by side. **One column**: centred, as on a narrower screen. Phones and narrower windows always use one column.
+
+![A wide screen: the panels, the list, and an item's details docked on the right](images/wide-inventory.png)
+
 ## Party
 
 In the Windows and Android apps, **Host a party** and **Join someone else's party**; in a party, the address others join at, and **Stop hosting** or **Leave party**. In a browser, how to host one. See [[Party Play]].

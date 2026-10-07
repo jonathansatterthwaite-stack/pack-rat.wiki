@@ -27,13 +27,15 @@ On a phone, the canvas has two pads. The **view pad** (bottom right) moves the v
 
 The **gear** in the editor's top bar sets how it works for you, kept on this device:
 
-- **Handles**: their size and opacity, the origin markers' opacity, how far around a handle still catches a touch, and the ✥ move handle (always, only on touch, or off).
-- **Canvas & view**: whether a finger on the canvas moves the view or only the pad does, locking the view, and where the view pad goes (or hiding it).
+- **Handles**: their size and opacity, the origin markers' opacity, how far around a handle still catches a touch, the ✥ move handle (always, only on touch, or off), and outlining the selected shape.
+- **Canvas & view**: whether a finger on the canvas moves the view or only the pad does, locking the view, folding the tools away (phone layout), and where the view pad goes (or hiding it).
 - **Snapping**: snapping to other shapes, the turning step (5°, 15°, 30° or 45°), and whether Snap starts on.
 - **Precision**: how slow a fine drag is, and the readout, magnifier, nudge pad and tap to select.
 - **Shortcuts**: every keyboard, mouse and touch shortcut.
 
 ![The editor's Preferences](images/icon-editor-prefs.png)
+
+**How it works** in the editor's top bar shows a short guide. The selected layer is outlined in its own shape as well as its box, and on a phone the tool tabs fold away while you move, resize or turn something (tap a tab to bring them back): both can be turned off in Preferences.
 
 Icons are drawn in one colour; Pack Rat colours them like its other icons. **Use this icon** saves it. Every drawing also goes into your **Drawings** library.
 
@@ -52,7 +54,7 @@ In the editor's **Variables** tab, a layer can be **bound** to a formula: its po
 | `worth`, `weight` | In gp and lb, with anything inside. |
 | `dt` | Seconds since the icon was last drawn (0 the first time). |
 
-The time is always there too: `hours12`, `minutes`, `seconds`, `time` and more, so a clock keeps the real time. Icons that use the time animate while they're on screen, as smoothly as the **Animations** setting allows (see [[Settings and Backups]]); ones showing only whole hours, minutes or seconds redraw once a second. Icons reading a value that's changing over time move with it (see [[GM Controls]]). Formulas can use `+ - * /`, comparisons, `a ? b : c`, and functions like `min`, `max`, `clamp`, `lerp`, `map` and `sin`. The **Functions** list in the tab explains each one.
+The time is always there too: `hours12`, `minutes`, `seconds`, `time` and more, so a clock keeps the real time. Icons that use the time animate while they're on screen, as smoothly as the **Animations** setting allows (see [[Settings and Backups]]); ones showing only whole hours, minutes or seconds redraw once a second. Icons reading a value that's changing over time move with it (see [[GM Controls]]). Formulas can use `+ - * /`, comparisons, `a ? b : c`, and functions like `min`, `max`, `clamp`, `lerp`, `map` and `sin`. The tab lists them in **Math**, **Logic** and **Animation**, each explained; click one (or a value under **Time** or **Pack Rat item**) to put it into the formula you're writing, its first argument selected to type over.
 
 Examples:
 
@@ -121,7 +123,7 @@ Any layer can be a **hotspot**: touching it does something. Select the layer, op
 
 Variables named `local_…` are the item's own **Local values**: they're kept, synced in a party, seen by the GM, read by its rules, and go with the item when it's traded. Others last while the details are open (a drum's wobble). Sounds play on the device that's touched; turn them down on **This device → Sounds** (see [[Settings and Backups]]).
 
-**Starters.** Catalog → Drawings has six ready to use or change: an **Abacus**, an **Hourglass** (a minute of sand), a **Lantern**, a **Drum**, a **Die** and a **Card deck** (tap to draw a card). **Add to my drawings** copies one, to give to an item with **Choose…** next to its icon; the editor's **Start from…** lists them too.
+**Starters.** Catalog → Drawings has some ready to use or change: an **Abacus**, an **Hourglass** (a minute of sand), a **Lantern**, a **Drum**, a **Die** and a **Card deck** (tap to draw a card); and live ones: a **Backpack** that fills as it's loaded, **Arrows** and **Rations** that show how many, a **Compass** and a **Totem** following the GM's map (Global values party_x, party_y, goal_x, goal_y), and a **Pocket watch**. **Add to my drawings** copies one, to give to an item with **Choose…** next to its icon; the editor's **Start from…** lists them too.
 
 ![The starters in Catalog → Drawings](images/catalog-starters.png)
 

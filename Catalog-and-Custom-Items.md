@@ -13,6 +13,10 @@ It has the inventory's tools (see [[Your Inventory]]):
 - Switch between a list and tiles.
 - **+** adds an item to your inventory straight away (on tiles: press and hold it and choose **Add to inventory**); tap an item for its details, then **Add** or **Buy**. Long lists show 150 at a time, with **Show more**.
 
+On a wide screen, the groups (Weapons, Armor, Gear & Tools…) and the other tabs (My items, Drawings, Templates) run down the side, with the chosen group's kinds (Simple, Martial…) under it, and an item's details open on the right.
+
+![The catalog on a wide screen](images/wide-catalog.png)
+
 ## Custom items
 
 Make a homebrew weapon, a family heirloom, or a +1 version of something from the catalog:

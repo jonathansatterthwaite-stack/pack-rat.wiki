@@ -54,7 +54,7 @@ A **panel** is a grid you fill with controls, arranged as suits you. Each contro
 
 ### Kinds of control
 
-Every control has a label and a colour (its edge, a tint of its background, and its highlights). Its **Kind** is a dropdown. Each one that sets a value says which value, and **for** whom: **Everyone** (a Global value), a character (their Local value) or one item.
+Every control has a label and a colour (its edge, a tint of its background, and its highlights). Its **Kind** is a dropdown, in three groups: **Layout** (Tabs), **Display** (Text, Picture) and **Interactive** (the rest). Each one that sets a value says which value, and **for** whom: **Everyone** (a Global value), a character (their Local value) or one item.
 
 | Control | What it does |
 |---|---|
@@ -64,9 +64,11 @@ Every control has a label and a colour (its edge, a tint of its background, and 
 | **Dropdown** | A list of choices, each with a label and a number. |
 | **Polygon** | A shape with 3 to 8 corners, each setting its own value. Drag the handle anywhere inside: the nearer a corner, the more its value. At a corner it has it all, along an edge the two ends share it, and in the middle all share it evenly. |
 | **Board** | A picture (a map, a dial) or a blank square with **pins** to drag. Each pin sets two values, from where it is across and down. |
-| **Icon** | Any item icon, as a picture. |
+| **Picture** | One of your [[drawings|Drawn Icons]] (choose one, or **Draw…** one right there), or a built-in icon. A drawing that reads Global values moves with them: a wind vane turning as you set the wind. |
 | **Text** | Words, and the value it shows (a doom clock's count). |
 | **Tabs** | Splits the panel into tabs, with levels (see below). |
+
+Buttons and tabs can show a drawing too (their picture button: your drawings come first).
 
 **Sliders and switches** have **More is towards** (or **On is towards**): right or top, or left or bottom. **Dropdown choices** have a label and a value each; leave the value empty to use the label (if it's a number) or the choice's place.
 

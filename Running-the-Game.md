@@ -13,7 +13,7 @@ Set **Settings → This device → Role on this device** to **GM**. The **GM** t
 
 Preparing is done in **Edit** mode (Settings → This device → Mode); **Play** puts the editing away for the session, while shops, treasure and panels still work. A simpler game? Switch off **Rules, values and controls** on the campaign's card in Settings → Campaigns.
 
-All of it belongs to the campaign you're in. When you load the campaign into a party, it comes along. The Inventory tab only shows while the GM plays a character in the campaign.
+All of it belongs to the campaign you're in. When you load the campaign into a party, it comes along. The Inventory tab stays too, for a GM who also plays (or keeps a character's things).
 
 ## Host and GM
 

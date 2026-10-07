@@ -255,6 +255,8 @@ Each entry's `id` is a catalog item.
 
 **`starterTemplates`** are example templates players can add from Catalog → Templates.
 
+**`showcase`**: `false` leaves out the example items a new install's first character starts with (a backpack, rations and arrows, a compass, a totem, a pocket watch, playing cards: see [[Getting Started]]). They're made from the system's `container`, `consumable`, `ammunition`, `tool` and `gear` templates where it has them.
+
 ## Panels
 
 Panels are your system's own screens:

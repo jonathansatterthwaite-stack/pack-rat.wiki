@@ -13,7 +13,18 @@ To update the Windows or Android app, download the new version the same way. You
 
 ## Your first character
 
-Pack Rat starts with a campaign called *My campaign* and a blank character called *Adventurer*. Tap the name at the top to switch characters (or [[campaigns|Campaigns]]), or go to **Settings → Campaigns** to rename it or make more (on the campaign's card).
+Pack Rat starts with a campaign called *My campaign* and a character called *Adventurer*. Tap the name at the top to switch characters (or [[campaigns|Campaigns]]), or go to **Settings → Campaigns** to rename it or make more (on the campaign's card).
+
+The Adventurer starts with a few things to try, each saying what it does in its details:
+
+- a **Backpack** whose picture fills up as it's loaded, holding **Rations** and **Arrows** whose pictures show how many you have: use a ration and watch;
+- a **Compass** that points from the party to the goal on the GM's map, and a **Totem** that wiggles and glows when the party is near it (take the GM role in **Settings → This device**, then drag the pins on **GM → Controls → Map**);
+- a **Pocket watch** keeping the real time;
+- a deck of **Playing cards** to draw from.
+
+![A new install's first character](images/first-character.png)
+
+Keep them, change them, or remove them. They're the same kind of [[drawn icons|Drawn Icons]] you can make yourself. (A game system can leave them out.)
 
 1. Set **STR** and **DEX** in the character panel (D&D 5e). They drive your carrying capacity, Armor Class and attacks. Another game system's panels have their own.
 2. Open the **Catalog** tab and add your starting gear. An equipment pack (e.g. *Explorer's Pack*) can be unpacked straight into a backpack: see [[Containers]].
