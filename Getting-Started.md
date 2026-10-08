@@ -18,7 +18,7 @@ Pack Rat starts with a campaign called *My campaign* and a character called *Adv
 The Adventurer starts with a few things to try, each saying what it does in its details:
 
 - a **Backpack** whose picture fills up as it's loaded, holding **Rations** and **Arrows** whose pictures show how many you have: use a ration and watch;
-- a **Compass** that points from the party to the goal on the GM's map, and a **Totem** that wiggles and glows when the party is near it (take the GM role in **Settings → This device**, then drag the pins on **GM → Controls → Map**);
+- a **Compass** that points from the party to the goal on the GM's map, and a **Totem** that wiggles and glows when the party is near it (take the GM role in **Settings → This device**, then drag the party's tent on **GM → Controls → Map**; the goal's chest is on a layer that starts locked: expand the map and press **Layers** to unlock it);
 - a **Pocket watch** keeping the real time;
 - a deck of **Playing cards** to draw from.
 

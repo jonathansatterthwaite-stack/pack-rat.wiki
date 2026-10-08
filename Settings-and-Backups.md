@@ -28,7 +28,7 @@ How smoothly moving icons animate on this device: clocks, and icons following a 
 
 ## Full-colour drawings
 
-Drawings in their own colours (see [[Drawn Icons]]) show their item's type colour behind them in lists, so they still sort by colour: **Plate** (a soft disc, to start with), **Outline** (round the drawing) or **None**. Turning off **Type colour** in a list's View menu turns it off there too.
+Drawings in their own colours (see [[Drawn Icons]]) show their item's type colour behind them in lists, so they still sort by colour: **Plate** (a soft disc, to start with), **Outline** (round the drawing) or **None**. **Plate size** (or **Outline size**): **Small**, **Medium** or **Large**. A list's View menu can turn it off for that list (its **Plate** or **Outline** chip), as does turning off **Type colour**. The item's details show the drawing without it.
 
 ## Wide screens
 

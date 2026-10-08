@@ -33,7 +33,7 @@ Every list has a search box and a **View** button. View opens a panel over the l
 
 On tiles, the small labels show an item's worth (top left) and weight (top right), and along the bottom how many are in a stack or how full a container is.
 
-**Show on rows / Show on tiles** turns each part on or off: **Picture**, **Name**, **Type colour** (icons and tiles in their type's colour, else grey), **Details** ("Simple melee · 1d6 piercing", a container's load, notes), **Tags** (equipped, attuned and other states, charges, where it is), **Worth**, **Weight**, **Quantity** (the − / + on rows; the count or fullness on tiles), **Buttons** (equip, write in…: rows only; on tiles they're in the item menu) and **Card** (the border, background and fill: off, a tile is just its picture and words). Rows and tiles keep their own choices, and each list remembers its own; **Back to how they were** resets them.
+**Show on rows / Show on tiles** turns each part on or off: **Picture**, **Name**, **Type colour** (icons and tiles in their type's colour, else grey), **Plate** or **Outline** (behind drawings in their own colours: see [[Settings and Backups]]), **Details** ("Simple melee · 1d6 piercing", a container's load, notes), **Tags** (equipped, attuned and other states, charges, where it is), **Worth**, **Weight**, **Quantity** (the − / + on rows; the count or fullness on tiles), **Buttons** (equip, write in…: rows only; on tiles they're in the item menu) and **Card** (the border, background and fill: off, a tile is just its picture and words). Rows and tiles keep their own choices, and each list remembers its own; **Back to how they were** resets them.
 
 ## Finding things
 
