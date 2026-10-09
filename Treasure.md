@@ -8,10 +8,10 @@ The GM tab's **Treasure** is for loot: **hoards** you make (or roll up on **trea
 
 - **Add items** opens the catalog (the same list as a shop's): search, filter and add. Adding an item again adds more.
 - A hoard shows like an inventory, with the same tools (search, sort, list or tiles, filters): what's **Loose**, then a section for each container. Drag items into containers (a chest holding a pouch), change how many, or open an item to set its **Location** or **Take it out**.
-- **Coins**: how many of each coin.
+- **Coins**: how many of each coin. (They're items, as in an inventory: giving the hoard moves them once.)
 - Its header says how many items, its coins and what it's all worth. Hoards can be renamed, copied and deleted.
 
-Hoards belong to the campaign, on the GM's device.
+Hoards belong to the campaign, on the GM's device. In a party, what players **discard** arrives in a hoard called **Discarded**, each item with "Discarded by …" in its history.
 
 ### Giving a hoard
 

@@ -71,12 +71,20 @@ While searching or filtering, everything matching is shown in one list, each tag
 
 - Let go **in the middle**, or **outside**, to cancel. (A tap still opens the details.)
 - **+** is always straight above and **−** straight below, for things that stack (or when you have more than one).
-- Around the sides: **Details**, **Use** (for an [interactive drawing](Drawn-Icons#making-it-interactive)), **Write** or **Read**, **Equip** or **Unequip**, your states (**Attuned: turn on / off**), **Edit** (in Edit mode), **Move to…**, **Sell**, **Trade** (in a party) and **Remove**. Only what applies shows. At the edge of the screen they move to the side away from it, always a button's width apart; near the top or bottom, the ring moves to keep **+** and **−** on screen.
-- **Move to…** lists where it can go: on person, into a container, or strapped to one.
+- Around the sides: **Details**, **Use** (for an [interactive drawing](Drawn-Icons#making-it-interactive)), **Write** or **Read**, **Equip** or **Unequip**, your states (**Attuned: turn on / off**), a container's own actions ("Shake one out"), **Edit** (in Edit mode), **Move to…**, **Sell**, **Trade** and **Show…** (in a party) and **Remove** (in a party, **Discard**: see [[Trading]]). Only what applies shows. At the edge of the screen they move to the side away from it, always a button's width apart; near the top or bottom, the ring moves to keep **+** and **−** on screen.
+- **Move to…** lists where it can go: on person, into a container (or one of its compartments), or strapped to one.
 - **Remove** asks first (Undo still works after). A container's contents stay where it was.
 - With a mouse, **right-click** opens it to click (the middle closes it); the keyboard's menu key works too (arrows go round it, Escape closes it).
 
 Other lists have the menu too, with their own options: **Add to inventory** in the catalog, for instance.
+
+## Equipment slots
+
+A game system can have **slots**: where equipped things go. D&D 5e has two **Hands** and **Armor**: a weapon takes a hand, a two-handed one both (and a versatile one, while it's **Two-handed**), a shield a hand, armor the armor slot. A line above your inventory shows them (*Hands 2/2 · Armor 1/1*); tap it for what's in each, to unequip.
+
+Equipping into a full slot asks what to take out: **Unequip** what's there, or switch off what makes it take more room (*Longsword: Two-handed off*, to take a shield). An item's details say where it **Equips in**.
+
+![Equipping a shield while a longsword is held two-handed](images/equip-slots.png)
 
 ## An item's details
 
@@ -97,6 +105,7 @@ If its drawing is **interactive**, the picture can be used there: tap, drag or f
 - The item's **states** you can switch, such as **Attuned** in D&D 5e, with your count against your limit (3 to begin with; the GM can change it). Going over warns you. A state can be locked while another is on (a curse that won't let go); then only the GM can change it. See [[Item States and Rules]].
 - **Charges**, for items with them.
 - **Notes**: engravings, who gave it to you…
+- **History**: where it came from ("From Bramble, in a trade", "From Ogre's chest (treasure)", "Discarded by Pip").
 - **Change icon**: pick a different icon or a drawing for this copy (see [[Drawn Icons]]).
 
 Along the bottom: **Remove** (it asks first), **Sell** (at a price you choose), **Edit** (change this copy only), **Save as custom** (make it a reusable custom item) and, in a party, **Trade**.

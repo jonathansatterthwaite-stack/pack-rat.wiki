@@ -14,6 +14,14 @@ Press **Trade** on a player's card in the Party tab, or **Trade** in an item's d
 
 Giving a container gives what's in it and strapped to it too (its contents are ticked with it). A deck of cards goes with its cards. An item's own **Local values** go with it (a lantern's oil, an abacus's count).
 
+## Showing an item
+
+**Show…** in an item's menu (or **Show** in its details) shows it to players you choose, or the GM. It pops up for them: its details, its notes, what's in it, with **Seen**. Nothing changes hands, and it goes once everyone's seen it. (What it could become, its layers, isn't sent.)
+
+## Discarding
+
+In a party, **Remove** is **Discard**: the item goes to the GM, into a **Discarded** hoard on their Treasure tab, ready to give out again (see [[Treasure]]). What was in a container stays with you. If no GM is connected, it waits at the host.
+
 ## Answering an offer
 
 The other player sees the offer straight away, on the Party tab (the tab shows a count).

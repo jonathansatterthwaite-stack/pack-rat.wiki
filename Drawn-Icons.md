@@ -9,7 +9,12 @@ When editing an item, **Draw…** next to its icon opens the editor. **Edit draw
 
 ![The icon editor](images/icon-editor.png)
 
-- **Shapes** (left): tap one to add it. Polygons, ellipses and arcs, gears, arrows, hearts, shields and more; most have settings like the number of sides. A popup shows it first, with a short guide to the tool tabs: set its **size** and settings (Layer), its look (**Outline only**, **Rounded**, **Glow**, **Shadow**: Modifiers) and a first animation (**Spin**, **Pulse**, **Blink**: Variables), then **Add to the drawing**. Tick **Skip this next time** and shapes go straight in.
+- **Library** (left), with chips across its top:
+  - **Shapes**: tap one to add it. Polygons, ellipses and arcs, gears, arrows, hearts, shields and more; most have settings like the number of sides. A popup shows it first, with a short guide to the tool tabs: set its **size** and settings (Layer), its look (**Outline only**, **Rounded**, **Glow**, **Shadow**: Modifiers) and a first animation (**Spin**, **Pulse**, **Blink**: Variables), then **Add to the drawing**. Tick **Skip this next time** and shapes go straight in.
+  - **Parts**: kits (a sword, an axe, a potion, a shield, a bag, a bow, a staff), their parts in slots: blades, guards, grips, pommels. Tap a part and it goes where it belongs in the kit's group, so a blade, a guard, a grip and a pommel make a sword; tap another blade and it swaps in, keeping how you moved and coloured it. **Whole sword** adds one of each. The parts are ordinary layers: change them as you like.
+  - **Symbols**: dice (d4 to d20), suits, marks (skull, crossed swords, coin, crown…), elements (flame, water, frost…). Each goes in on its own.
+  - **My drawings**: one of your drawings goes in as a group, with its variables.
+  - **Text** (see below).
 - **Select** a layer by tapping (or clicking) it on the canvas; tap the same spot again for the one under it (a note at the top names it). The **strip** beside the canvas lists the layers too.
 - **Move** the selected layer by dragging its **✥** handle (in its middle, or beside it when it's small), or press and hold the shape. Drag the square handles to resize it, and the round one to turn it.
 - Moving lines a layer up with the others' edges and middles, and the canvas's, with pink guide lines. **Snap** (top bar) also lines it up with the grid and turns it in steps.
@@ -18,6 +23,13 @@ When editing an item, **Draw…** next to its icon opens the editor. **Edit draw
 - **Layers** (right) orders, hides, locks and groups them. Dragging a layer into a group (or out of one) keeps it where it is on the canvas.
 - **Modifiers** add outlines, fills, effects (glow, shadow, blur…), rounded corners, warps, and **masks**, which cut or clip the layers below them.
 - **Start from…** copies one of your drawings to start from.
+- **Turn into a path** (Layer → Shape) makes a shape, with its warps and rounded corners, an outline of its own.
+
+![The Library's Parts: a whole sword](images/icon-editor-library.png)
+
+### Text
+
+**Library → Text** adds words in one of three fonts, **Serif**, **Rounded** or **Hand**, regular or bold. Type them in **Layer → Text**, with the font, bold, alignment and line spacing. The layer's height is the size of the letters. Words can show values in braces, worked out like a formula: `{qty} arrows`, `{hours}:{minutes}`, `{local_heat}`; a drawing that does is live. The letters are drawn as shapes, so they look the same everywhere and take modifiers like any shape.
 
 On a phone, the **view bar** along the bottom of the canvas moves the view: **Fit**, **1:1** and centre on the selection on the left, a **touchpad** button in the middle (press it and drag), the zoom on the right. A finger on the canvas doesn't move the view, so you can't knock it by accident (two fingers still pinch to zoom). The **nudge pad** (while a layer is selected) moves the layer by 1, or 10, at a tap, and its **Fine** slows down drags. While you drag, a magnifier shows what's under your finger. Turned sideways, the tools stand beside the canvas, with the tabs down the right.
 

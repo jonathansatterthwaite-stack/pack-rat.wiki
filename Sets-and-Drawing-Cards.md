@@ -14,7 +14,7 @@ Sets don't stack (each has its own pieces). Selling or trading a set takes its p
 
 ## Drawing at random
 
-**Draw a card** (or **Take one at random** for other sets) opens the draw window.
+**Draw a card** (or **Take one at random** for other sets) opens the draw window. These are the set's **actions**: when editing it, reword them ("Fish one out"), change what they do, or add more (see [[Containers]]); they're in its item menu too.
 
 ![Four cards drawn](images/draw-window.png)
 

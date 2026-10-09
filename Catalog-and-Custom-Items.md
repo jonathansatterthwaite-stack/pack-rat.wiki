@@ -56,6 +56,7 @@ A template decides an item's fields and what its items can do. The built-in temp
 - **Example templates** from the game system you haven't got show with dashed edges: **Add to my templates** adds one. D&D 5e's are *Spell Scroll*, *Gemstone* and *Cursed Item*.
 - With **no game system** there's one plain template, *Item*, to make others from.
 - **New item** on a template makes an item with it.
+- **Used by N items** shows them in the catalog (a search for the template).
 
 ## Colours
 

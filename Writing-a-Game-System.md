@@ -112,7 +112,8 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
 ```
 
 - **`who`:** the player switches `"player"` states with a checkbox on the item; only the GM switches `"gm"` ones. The GM can always override any state (On / Off / the player's choice).
-- **`requires`:** only items with that feature (or a layer for the state) can have it.
+- **`requires`:** only items with that feature (or a layer for the state) can have it. **`requiresProperty`:** and only those with a property starting with it (`"Versatile"` for D&D 5e's Two-handed).
+- A campaign can add states of its own (Settings → Campaigns → Item states); the system's can't be removed.
 - **`limit`:** how many of a character's items can have the state on.
   - The number is the character's Local value named `value` (the GM sets it on the character's card, or in Controls → Values), else `default`. Older files' `"gmValue": "gm_attuneSlots"` still work.
   - `mode` is `"warn"` (allowed, with a warning) or `"block"`.
@@ -181,6 +182,23 @@ Global and Local values are numbers the GM sets (see the guide's GM Controls pag
 - `scope` is `"global"` (one for the whole campaign) or `"local"` (a character's, or an item's).
 - `choices` names each step (0, 1, 2…): the GM picks from a list.
 - A state's `limit.value` is a Local value too (see above).
+
+## Equipment slots
+
+Where equipped things go. Each slot has a count, and rules saying what goes in it (as a container's: `item`, `group`, `template`, `category`, `feature`, `property`, `name`), each taking `size` places; a rule with a `state` applies only while that state is on. An item goes in the first slot with a rule it matches. Equipping into a full slot asks what to take out (or to switch off a state that makes something take more room). Without `slots`, anything can be equipped.
+
+```json
+"slots": [
+  { "key": "hands", "label": "Hands", "count": 2, "rules": [
+    { "feature": "weapon", "property": "Two-handed", "size": 2 },
+    { "feature": "weapon", "state": "twoHanded", "size": 2 },
+    { "feature": "weapon" },
+    { "feature": "armor", "category": ["Shield"] } ] },
+  { "key": "armor", "label": "Armor", "count": 1, "rules": [{ "feature": "armor" }] }
+]
+```
+
+An item can say its own: `slot` (a slot's key, or `"none"`) and `slotSize`.
 
 ## Characters: `stats`, `campaignSettings` and `terminology`
 

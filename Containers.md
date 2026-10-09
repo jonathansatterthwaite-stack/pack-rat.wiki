@@ -25,9 +25,13 @@ Weight inside a container counts toward what you carry, unless it's a weightless
 
 A backpack can have gear strapped to the outside: bedrolls, rope, a shield. Drag items onto its **Strapped outside** area, or choose *Strapped to Backpack* as the Location. Strapped gear doesn't use up the backpack's capacity, but it's still carried weight.
 
-## Quivers and cases
+## Compartments
 
-Some containers only take their own kind of thing, counted rather than weighed:
+A container can have spaces of its own: a side pocket, a lid, a hidden pouch. Each shows as a section of the container, with its load; it has a capacity of its own, or shares the container's. Choose one as an item's Location (*In Backpack: Side pocket*), or drag items onto it. Set them up when editing the container (**Compartments**); removing one puts what was in it into the main space.
+
+## What it holds
+
+A container can take anything, or **only** certain things: rules for certain items, a group, a template, or names with certain words. Given a count, it's counted rather than weighed. The catalog's:
 
 | Container | Holds |
 |---|---|
@@ -35,7 +39,26 @@ Some containers only take their own kind of thing, counted rather than weighed:
 | Crossbow bolt case | 20 bolts |
 | Map or scroll case | 10 rolled-up sheets of paper, maps, letters, notes or scrolls. Parchment counts double. |
 
-Moving a big stack in moves only what fits, and the rest stays where it was. The [[Combat]] panel uses the ammunition in quivers first.
+Moving a big stack in moves only what fits, and the rest stays where it was. Something it doesn't take can't go in (it says what it holds). The [[Combat]] panel uses the ammunition in quivers first.
+
+[[Coins]] are items, so a coin pouch or a **piggy bank** is just a container that takes the coins. It can keep them **apart** from your Coins panel: they're still yours, just not counted there until they come out.
+
+## Actions
+
+A container can have **actions**, in its own words, in its item menu and its details. Each does one of these:
+
+- **takes one out, at random** ("Shake one out", "Fish one out", "Draw a card");
+- **takes one out** that you choose;
+- **takes everything out** ("Tip it out", "Smash it");
+- **puts things in** (a list of what you carry that it takes);
+
+and then, if you like, switches one of the item's states on or off: *Smash it* takes everything out, then turns **Broken** on (one of the campaign's own states, see [[Item States and Rules]]). What comes out goes where the container is. A deck of cards starts with **Draw a card** and **Take all out**, which you can reword or change (see [[Sets and Drawing Cards]]).
+
+## Sealed
+
+A **sealed** container hides what's in it from players: its section says it's sealed, and what's inside isn't in lists, searches or the coin purse. The GM sees it. Its actions still work: shake the piggy bank and see what falls out.
+
+![A piggy bank: only coins, kept apart, sealed, with its actions](images/container-card.png)
 
 ## Liquids
 
@@ -56,4 +79,4 @@ Adding an equipment pack from the catalog (e.g. *Explorer's Pack*) lets you plan
 
 ## Making your own containers
 
-Any item can be a container: tick **Container** in its features and set its capacity, whether it has straps, whether its contents are weightless, and whether it only holds certain things. See [[Item Features]].
+Any item can be a container: tick **Container** in its features and choose what it **Holds**: **Things** (with its capacity, straps, weightless contents, what it takes, compartments), a **Liquid**, **Its pieces** (a set, like a deck of cards) or **A pack's contents** (unpacked when you get it). Then its actions, and whether it's sealed. See [[Item Features]].
