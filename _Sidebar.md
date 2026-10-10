@@ -1,3 +1,5 @@
+**Pack Rat is now [Is This A Mimic?](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic)**
+
 **[[Home]]**
 
 **Playing**
