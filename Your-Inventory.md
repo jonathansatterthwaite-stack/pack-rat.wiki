@@ -41,7 +41,7 @@ On tiles, the small labels show an item's worth (top left) and weight (top right
 
 - **Search** by name, category, notes, or your own name for an item.
 - **Sort** by equipped first, name, type, heaviest, most valuable, quantity or recently added; the arrow reverses it.
-- **Filter** with the chips: *Equipped*, or a group like *Weapons* or *Gear & Tools*. Picking a group shows a second row to narrow it down (e.g. just Tools).
+- **Filter** with the chips: *Equipped*, or a template like *Weapons* or *Gear & Tools*. Picking one shows a row to narrow it down (e.g. just Tools), and picking that its categories (e.g. Artisan's Tools).
 
 ### Search keys
 
@@ -49,7 +49,7 @@ The search understands a few keys, each a letter and a colon:
 
 | Key | Finds | Examples |
 |---|---|---|
-| `t:` | a type: its group, template or category | `t:armor`, `t:"gear & tools"` |
+| `t:` | a type: its template (or one it's under) or category | `t:armor`, `t:"gear & tools"` |
 | `c:` | things inside a container | `c:backpack` |
 | `s:` | a state | `s:equipped`, `s:attuned`, `s:custom`, `s:container` (holds things) |
 
@@ -72,7 +72,7 @@ While searching or filtering, everything matching is shown in one list, each tag
 - Let go **in the middle**, or **outside**, to cancel. (A tap still opens the details.)
 - **+** is always straight above and **−** straight below, for things that stack (or when you have more than one).
 - Around the sides: **Details**, **Use** (for an [interactive drawing](Drawn-Icons#making-it-interactive)), **Write** or **Read**, **Equip** or **Unequip**, your states (**Attuned: turn on / off**), a container's own actions ("Shake one out"), **Edit** (in Edit mode), **Move to…**, **Sell**, **Trade** and **Show…** (in a party) and **Remove** (in a party, **Discard**: see [[Trading]]). Only what applies shows. At the edge of the screen they move to the side away from it, always a button's width apart; near the top or bottom, the ring moves to keep **+** and **−** on screen.
-- **Move to…** lists where it can go: on person, into a container (or one of its compartments), or strapped to one.
+- **Move to…** lists where it can go: on person, or into a container or one of its compartments (*Backpack: Strapped outside*).
 - **Remove** asks first (Undo still works after). A container's contents stay where it was.
 - With a mouse, **right-click** opens it to click (the middle closes it); the keyboard's menu key works too (arrows go round it, Escape closes it).
 
@@ -106,9 +106,10 @@ If its drawing is **interactive**, the picture can be used there: tap, drag or f
 - **Charges**, for items with them.
 - **Notes**: engravings, who gave it to you…
 - **History**: where it came from ("From Bramble, in a trade", "From Ogre's chest (treasure)", "Discarded by Pip").
-- **Change icon**: pick a different icon or a drawing for this copy (see [[Drawn Icons]]).
+- **Change icon**: pick a different icon or a drawing (saved as a custom item in the catalog, like Edit).
+- A container's details list what's in it (see [[Containers]]).
 
-Along the bottom: **Remove** (it asks first), **Sell** (at a price you choose), **Edit** (change this copy only), **Save as custom** (make it a reusable custom item) and, in a party, **Trade**.
+Along the bottom: **Remove** (it asks first), **Sell** (at a price you choose), **Edit** (saved in the catalog as a custom item: see [[Catalog and Custom Items]]), **Save as custom** (make it a reusable custom item) and, in a party, **Trade**.
 
 ## Stacks
 

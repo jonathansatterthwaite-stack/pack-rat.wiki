@@ -36,7 +36,7 @@ The campaign you're playing opens up across the page, with two more parts beside
 
 ![Editing a campaign](images/campaign-edit.png)
 
-- **Game system**: what the campaign plays: its templates, item groups, catalog, money, weight unit and panels, or **No game system**. D&D 5e comes with Pack Rat; add others in [[Files]]. Each campaign keeps its own, so switching campaigns switches the system with it. Items already made keep their details if it changes.
+- **Game system**: what the campaign plays: its templates, catalog, money, weight unit and panels, or **No game system**. D&D 5e comes with Pack Rat; add others in [[Files]]. Each campaign keeps its own, so switching campaigns switches the system with it. Items already made keep their details if it changes.
 - **Rules**: whether coins have weight (when the system's coins weigh anything), and the settings the system uses (D&D 5e: encumbrance, standard, variant or off). They're per campaign.
 - **Rule packages** hold custom items and templates, and are shared between campaigns: your homebrew sword can be in every campaign, or only the one it belongs to. Tick the packages a campaign uses; its catalog shows their items. **New items here** picks the package new custom items and templates go into.
 

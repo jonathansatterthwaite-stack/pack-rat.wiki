@@ -1,4 +1,4 @@
-Pack Rat is an inventory engine. Everything that belongs to one game comes from a **game system**: its item templates, item groups, features, states, money, weight unit, catalog, roll tables, its own words for a few things, and the panels above the inventory.
+Pack Rat is an inventory engine. Everything that belongs to one game comes from a **game system**: its item templates, features, states, money, weight unit, catalog, roll tables, its own words for a few things, and the panels above the inventory.
 
 D&D 5e (SRD 5.1) comes with Pack Rat, written as a system ([js/systems/dnd5e.js](https://github.com/jonathansatterthwaite-stack/pack-rat/blob/main/js/systems/dnd5e.js), [dnd5e-panels.js](https://github.com/jonathansatterthwaite-stack/pack-rat/blob/main/js/systems/dnd5e-panels.js)). So does a small made-up example deliberately unlike it, **Slot Delve** ([js/systems/slot-delve.js](https://github.com/jonathansatterthwaite-stack/pack-rat/blob/main/js/systems/slot-delve.js)): slots instead of pounds, the silver standard, armor points instead of Armor Class. Read the two side by side.
 
@@ -13,7 +13,6 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
   "name": "My Game",
   "version": 1,
   "description": "…",
-  "groups": [],
   "templates": [],
   "features": [],
   "commonFields": [],
@@ -39,22 +38,25 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
 - Everything else is optional, apart from at least one template.
 - A file Pack Rat can't use is refused when imported.
 
-## Groups and templates
+## Templates
 
-**Groups** are what the catalog tabs, inventory filters and colours show:
+**Templates** decide an item's fields and what it can do. They nest: a template with a `parent` is a kind of that one.
+
+- The top templates (no `parent`) are what the catalog's list, the inventory filters and the colours show. Each has a `hue`.
+- The templates under one are its sub-filters, each in a shade of its hue (or its own `hue`). Its own categories are sub-filters too.
+- A template's categories are the next level down: under Gear & Tools, Tools, then Artisan's Tools, Gaming Set… (each a little lighter or darker in Tools' shade).
+- `abstract: true`: a template that only gathers others (Slot Delve's Arms & Armor; D&D 5e's Gear & Tools). Nothing is made with it.
+- `renamedCategories` (`{ "template id": { "old": "new" } }`): categories renamed in a newer version of the system; players' custom items with the old name get the new one.
+- List them in the order they show, a template's ones after it.
+- The only difference between a system's templates and a player's own is that players can change and delete their own. A player's can go under any template.
 
 ```json
-{ "id": "arms", "name": "Arms & Armor", "hue": 5, "templates": ["sd-weapon", "sd-armor"] }
+{ "id": "arms", "name": "Arms & Armor", "plural": "Arms & Armor", "hue": 5, "icon": "swords", "abstract": true }
 ```
-
-- A group with several templates shows them as its subcategories, each in a shade of the group's hue.
-- `split` (D&D 5e's treasure) gives some categories of a template subcategories of their own.
-
-**Templates** decide an item's fields and what it can do:
 
 ```json
 {
-  "id": "sd-weapon", "name": "Weapon", "plural": "Weapons", "group": "arms", "icon": "swords",
+  "id": "sd-weapon", "name": "Weapon", "plural": "Weapons", "parent": "arms", "icon": "swords",
   "categories": ["Blade", "Club"], "categoryLabel": "Kind",
   "fields": [{ "key": "reach", "label": "Reach", "kind": "text" }],
   "features": { "attack": "main", "equippable": true, "stacks": false },
@@ -64,6 +66,8 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
   "triggers": []
 }
 ```
+
+Files from before templates nested had **`groups`** (`{ "id", "name", "hue", "templates": [ids] }`; a group's `split` is dropped: the template's categories do that now). They still import: a group of one template becomes that template (with the group's hue); a group of several becomes an abstract template above them. `legacyGroups` (`{ "old group id": "template id" }`) says which template an old group is now, so container rules, players' templates and colours that named a group keep working.
 
 **Fields**
 
@@ -185,7 +189,7 @@ Global and Local values are numbers the GM sets (see the guide's GM Controls pag
 
 ## Equipment slots
 
-Where equipped things go. Each slot has a count, and rules saying what goes in it (as a container's: `item`, `group`, `template`, `category`, `feature`, `property`, `name`), each taking `size` places; a rule with a `state` applies only while that state is on. An item goes in the first slot with a rule it matches. Equipping into a full slot asks what to take out (or to switch off a state that makes something take more room). Without `slots`, anything can be equipped.
+Where equipped things go. Each slot has a count, and rules saying what goes in it (as a container's: `item`, `template` (and those under it), `category`, `feature`, `property`, `name`), each taking `size` places; a rule with a `state` applies only while that state is on. An item goes in the first slot with a rule it matches. Equipping into a full slot asks what to take out (or to switch off a state that makes something take more room). Without `slots`, anything can be equipped.
 
 ```json
 "slots": [

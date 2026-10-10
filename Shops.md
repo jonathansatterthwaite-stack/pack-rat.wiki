@@ -58,7 +58,7 @@ Prices and opening change for everyone as soon as the value does, and in a party
 Tick **This shop buys items from players** and set:
 
 - a **default offer**, as a % of the list price (0% means it won't buy);
-- an offer for each **item type** (e.g. 100% for gems);
+- an offer for each **item type**: each template, yours too (e.g. 100% for treasure);
 - offers for **specific items**: their own %, or a fixed price (2 gp per wolf pelt, even though pelts have no list price).
 
 An item sells for what it's worth **as it is now**: an identified gem for its real value, a cursed item for whatever its curse says (see [[Item States and Rules]]).

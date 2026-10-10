@@ -15,23 +15,27 @@ Every container is listed as an item where it's carried (*On person*, or inside 
 - The **↑ ↓** buttons put the sections in the order you like. The order is saved with the character.
 - The **⋯** button opens the container's details.
 
+A container's **details** list what's in it with the inventory's own tools: search, **View** (rows or tiles, sort), each thing's menu, counts and dragging.
+
+![A backpack's details](images/container-details.png)
+
 ## How full it is
 
 A container's heading shows its load against its capacity (e.g. *16 / 30 lb*). A faint tint fills the row as it fills up, and turns red when it's over capacity. On tiles, a gauge inside the tile rises as it fills.
 
 Weight inside a container counts toward what you carry, unless it's a weightless container like a *Bag of Holding*.
 
-## Strapped outside
+## Compartments and straps
 
-A backpack can have gear strapped to the outside: bedrolls, rope, a shield. Drag items onto its **Strapped outside** area, or choose *Strapped to Backpack* as the Location. Strapped gear doesn't use up the backpack's capacity, but it's still carried weight.
+A container can have spaces of its own: a side pocket, a lid, a hidden pouch, its outside. Each shows as a section of the container, the full width of it, with its load; its arrow folds it. Choose one as an item's Location (*Backpack: Side pocket*), or drag items onto it.
 
-## Compartments
+A backpack comes with **Strapped outside**: bedrolls, rope, a shield (*Backpack: Strapped outside*). Strapped gear doesn't use up the backpack's capacity, but it's still carried weight.
 
-A container can have spaces of its own: a side pocket, a lid, a hidden pouch. Each shows as a section of the container, with its load; it has a capacity of its own, or shares the container's. Choose one as an item's Location (*In Backpack: Side pocket*), or drag items onto it. Set them up when editing the container (**Compartments**); removing one puts what was in it into the main space.
+Set them up when editing the container (see [Making your own containers](#making-your-own-containers)); removing one puts what was in it into the main space.
 
 ## What it holds
 
-A container can take anything, or **only** certain things: rules for certain items, a group, a template, or names with certain words. Given a count, it's counted rather than weighed. The catalog's:
+A container can take anything, or **only** certain things: rules for certain items, a template (and the templates under it), or names with certain words. Given a count, it's counted rather than weighed. The catalog's:
 
 | Container | Holds |
 |---|---|
@@ -41,7 +45,7 @@ A container can take anything, or **only** certain things: rules for certain ite
 
 Moving a big stack in moves only what fits, and the rest stays where it was. Something it doesn't take can't go in (it says what it holds). The [[Combat]] panel uses the ammunition in quivers first.
 
-[[Coins]] are items, so a coin pouch or a **piggy bank** is just a container that takes the coins. It can keep them **apart** from your Coins panel: they're still yours, just not counted there until they come out.
+[[Coins]] are items, so your coin purse, a coin pouch or a **piggy bank** is just a container that takes the coins. It can keep them **apart** from your Coins panel: they're still yours, just not counted there until they come out.
 
 ## Actions
 
@@ -52,11 +56,17 @@ A container can have **actions**, in its own words, in its item menu and its det
 - **takes everything out** ("Tip it out", "Smash it");
 - **puts things in** (a list of what you carry that it takes);
 
-and then, if you like, switches one of the item's states on or off: *Smash it* takes everything out, then turns **Broken** on (one of the campaign's own states, see [[Item States and Rules]]). What comes out goes where the container is. A deck of cards starts with **Draw a card** and **Take all out**, which you can reword or change (see [[Sets and Drawing Cards]]).
+and then, if you like, switches one of the item's states on or off (actions take from its main space, not its compartments): *Smash it* takes everything out, then turns **Broken** on (one of the campaign's own states, see [[Item States and Rules]]). What comes out goes where the container is. A deck of cards starts with **Draw a card** and **Take all out**, which you can reword or change (see [[Sets and Drawing Cards]]).
 
-## Sealed
+## How it shows what's in it
 
-A **sealed** container hides what's in it from players: its section says it's sealed, and what's inside isn't in lists, searches or the coin purse. The GM sees it. Its actions still work: shake the piggy bank and see what falls out.
+**Shows what's in it**, when editing a container:
+
+- **In the inventory**: a section of its own, below what you carry (and in its details).
+- **Only in its details**, like a deck of cards: what's in it isn't in your inventory list; open the container to see it. Your coin purse works this way.
+- **Sealed**: hidden from players. Its section and details say it's sealed, and what's inside isn't in lists, searches or the coin purse. The GM sees it. Its actions still work: shake the piggy bank and see what falls out.
+
+A compartment can show its contents its own way, or as the container does.
 
 ![A piggy bank: only coins, kept apart, sealed, with its actions](images/container-card.png)
 
@@ -79,4 +89,14 @@ Adding an equipment pack from the catalog (e.g. *Explorer's Pack*) lets you plan
 
 ## Making your own containers
 
-Any item can be a container: tick **Container** in its features and choose what it **Holds**: **Things** (with its capacity, straps, weightless contents, what it takes, compartments), a **Liquid**, **Its pieces** (a set, like a deck of cards) or **A pack's contents** (unpacked when you get it). Then its actions, and whether it's sealed. See [[Item Features]].
+Any item can be a container: tick **Container** in its features and choose what it **Holds**: **Things** (with its capacity, weightless contents, what it takes, compartments), a **Liquid**, **Its pieces** (a set, like a deck of cards) or **A pack's contents** (unpacked when you get it). Then its actions, and how it shows what's in it. See [[Item Features]].
+
+### Compartments
+
+**Compartments** in the editor lists them as cards. **Add a compartment**, then give it:
+
+- a **name**;
+- its **Room**: *In the container's capacity* (with a limit of its own if you like: a 5 lb pocket of a 30 lb backpack), or *A capacity of its own* (not counted in the container's; leave it empty for no limit: that's gear strapped outside);
+- under **What it holds, weight, how it shows**, a container's own options: what it holds and how many, contents that don't add weight, coins kept apart, and how it shows what's in it.
+
+![A backpack's compartments in its editor](images/compartments-editor.png)

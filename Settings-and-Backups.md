@@ -32,7 +32,7 @@ Drawings in their own colours (see [[Drawn Icons]]) show their item's type colou
 
 ## Wide screens
 
-How Pack Rat uses a screen wider than 1300 pixels. **Use the room** (to start with): the inventory's panels sit beside its list, an item's details open in a panel on the right (see [[Your Inventory]]), the catalog's groups run down the side, and GM panels sit side by side. **One column**: centred, as on a narrower screen. Phones and narrower windows always use one column.
+How Pack Rat uses a screen wider than 1300 pixels. **Use the room** (to start with): the inventory's panels sit beside its list, an item's details open in a panel on the right (see [[Your Inventory]]), the catalog's templates run down the side, and GM panels sit side by side. **One column**: centred, as on a narrower screen. Phones and narrower windows always use one column.
 
 ![A wide screen: the panels, the list, and an item's details docked on the right](images/wide-inventory.png)
 
